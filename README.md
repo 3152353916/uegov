@@ -7,7 +7,7 @@
 
 **在线地址**：<https://3152353916.github.io/uegov/> （GitHub Pages）
 
-首页宣传片通过 GitHub Release 资源提供（`v1.0`），其余资源均在 Pages 站内。
+首页宣传片已压缩为 720p（约 16.7 MB），随站内资源提供。
 
 ---
 
@@ -42,7 +42,7 @@
 
 | 资源 | 用途 |
 | --- | --- |
-| `assets/video/federation-city.mp4` | 首页「辉煌城市」宣传片（约 80 秒，H.264/AAC，85 MB，`preload="none"`，点击播放） |
+| `assets/video/federation-city.mp4` | 首页「辉煌城市」宣传片（约 80 秒，720p H.264/AAC，约 16.7 MB，`preload="none"`，点击播放） |
 | `assets/img/academy-hq.jpg` | 星际舰队学院总部 / 城市天际线（学院页头、学院轮播、视频封面） |
 | `assets/img/carousel-fleet.jpg` | 地球轨道舰队（首页轮播、星舰图鉴页头、影像档案 003） |
 | `assets/img/carousel-ship.jpg` | 联邦星舰 NCC-1849（首页轮播） |
@@ -116,6 +116,6 @@ C:\Users\TEXAS\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.
 ## 七、说明与免责
 
 - 纯 HTML5 + CSS + 原生 JavaScript，无构建依赖；所有图片、视频、字体（系统字体）均为本地资源。
-- 首页视频约 85 MB，首次点击播放时才会加载；如需在弱网环境分享，建议压缩后再上传。
+- 首页视频约 17 MB（720p），首次点击播放时才会加载；如仍觉缓慢，可进一步压缩到 480p 或改用国内视频平台。
 - 本站为非商业同人作品。**STAR TREK** 及相关名称、设定版权归 Paramount / CBS 所有；1,081 个宇宙、时空管理局、星尘、星寂、欧洛巴士、光明神殿与「互」等均为同人原创设定，与官方无关。
 - 页面中的邮箱地址（`@uegov.world`）为虚构示例。
