@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>联邦概况 · 星际联邦</title>
+<meta name="description" content="星际联邦的历史、治理结构、一千零八十一个宇宙、创立者星尘与时空管理局局长星寂。">
+<meta name="theme-color" content="#04070e">
+<meta property="og:title" content="联邦概况 · 星际联邦">
+<meta property="og:description" content="星际联邦的历史、治理结构、一千零八十一个宇宙、创立者星尘与时空管理局局长星寂。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/federation-flag-1200.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/img/federation-mark-256.png">
+<script>document.documentElement.classList.add("js");</script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-federation">
+<a class="skip-link" href="#main">跳至主要内容</a>
+<canvas class="starfield" id="starfield" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="lcars-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="星际联邦 · 首页">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/img/federation-mark.png" alt="" width="34" height="34"></span>
+      <span class="brand-text">
+        <strong>星际联邦</strong>
+        <em>UNITED FEDERATION OF PLANETS</em>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="federation.html" class="is-active">联邦概况</a>
+      <a href="starfleet.html">星际舰队</a>
+      <a href="ships.html">星舰图鉴</a>
+      <a href="academy.html">星际舰队学院</a>
+      <a href="charter.html">联邦宪章</a>
+      <a href="temporal.html">时空管理局</a>
+    </nav>
+
+    <div class="header-meta">
+      <div class="stardate-mini">
+        <span>STARDATE 星历</span>
+        <b>10680.1205</b>
+      </div>
+      <div class="stardate-mini">
+        <span>EARTH TIME 地球时间</span>
+        <b data-clock>--:--:--</b>
+      </div>
+    </div>
+
+    <button class="menu-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navOverlay">
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<div class="nav-overlay" id="navOverlay" aria-hidden="true">
+  <nav class="nav-overlay__list" aria-label="移动端导航">
+    <a href="index.html"><span>01</span>首页</a>
+      <a href="federation.html" class="is-active"><span>02</span>联邦概况</a>
+      <a href="starfleet.html"><span>03</span>星际舰队</a>
+      <a href="ships.html"><span>04</span>星舰图鉴</a>
+      <a href="academy.html"><span>05</span>星际舰队学院</a>
+      <a href="charter.html"><span>06</span>联邦宪章</a>
+      <a href="temporal.html"><span>07</span>时空管理局</a>
+  </nav>
+  <div class="nav-overlay__foot">
+    <span>STARDATE 10680.1205</span>
+    <span>UEgov.world</span>
+  </div>
+</div>
+
+<main id="main">
+<section class="page-hero">
+  <div class="page-hero__bg">
+    <img src="assets/img/federation-flag.jpg" alt="" aria-hidden="true" width="1800" height="943">
+  </div>
+  <div class="container">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="index.html">首页</a><i>/</i><span>联邦概况</span></nav>
+    <div class="page-hero__title">
+      <h1>联邦概况</h1>
+      <span class="en">THE UNITED FEDERATION<br>OF PLANETS</span>
+    </div>
+    <p class="page-hero__lead">从旧金山的一间会议室，到一千零八十一个宇宙的共同议会。这里记录联邦的来处、它的治理方式，以及那些以宇宙为尺度的盟友与守望者。</p>
+    <div class="page-hero__meta">
+      <span>星历 <b>10680.1205</b> · 公元 10680.12.05</span>
+      <span>联邦元年 <b>2161</b></span>
+      <span>统辖宇宙 <b>1,081</b></span>
+      <span>首都 <b>地球 · 巴黎</b></span>
+      <span>议会 <b>旧金山</b></span>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="history">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div>
+        <span class="sec-head__index">01 / History</span>
+        <h2>从一颗蓝色行星，<br><em>到一千零八十一个宇宙</em></h2>
+      </div>
+      <p class="sec-head__lead">联邦的历史不是征服史，而是一部不断扩写「我们」的历史。每一次加入，都是一次自愿的选择。</p>
+    </div>
+    <ul class="timeline reveal">
+      <li>
+        <div class="timeline__year">2063<span>地球年</span></div>
+        <div class="timeline__body"><h3>首次接触</h3><p>瓦肯科考船降落在蒙大拿州博兹曼。人类第一次知道，自己并不孤独。</p></div>
+      </li>
+      <li>
+        <div class="timeline__year">2151<span>地球年</span></div>
+        <div class="timeline__body"><h3>企业号 NX-01 首航</h3><p>人类第一艘具备曲速五级巡航能力的星舰启程。它的任务不是征服，而是「去见那些从未见过我们的人」。</p></div>
+      </li>
+      <li class="is-key">
+        <div class="timeline__year">2161<span>联邦元年</span></div>
+        <div class="timeline__body"><h3>星际联邦成立</h3><p>地球、瓦肯、安多利亚与泰拉瑞特在旧金山签署《联邦宪章》。星尘作为第一位签署者，写下「和平的共同追求」。</p></div>
+      </li>
+      <li>
+        <div class="timeline__year">2256<span>星历</span></div>
+        <div class="timeline__body"><h3>克罗斯菲尔德级服役</h3><p>搭载孢子位移引擎的实验舰投入使用，联邦第一次以「非曲速」的方式跨越星际距离。</p></div>
+      </li>
+      <li>
+        <div class="timeline__year">2370s<span>星历</span></div>
+        <div class="timeline__body"><h3>自治同盟战争</h3><p>联邦与克林贡、罗慕伦并肩作战，付出巨大代价后赢得战争。这场战争重塑了星际舰队的设计哲学：探索者必须学会自卫。</p></div>
+      </li>
+      <li>
+        <div class="timeline__year">2410<span>星历</span></div>
+        <div class="timeline__body"><h3>第一条跨宇宙稳定通道</h3><p>联邦科学家与「互」的使者共同锚定第一条跨宇宙通道。宇宙事务院随之成立。</p></div>
+      </li>
+      <li>
+        <div class="timeline__year">7200<span>星历</span></div>
+        <div class="timeline__body"><h3>时空管理局成立</h3><p>在经历数次时间线危机后，联邦议会通过《时间线保护法》，设立独立于星际舰队的时空管理局。<span class="tag" style="margin-left:8px">本站设定</span></p></div>
+      </li>
+      <li class="is-key">
+        <div class="timeline__year">10680.1128<span>星历</span></div>
+        <div class="timeline__body"><h3>第 1,081 宇宙加入联邦</h3><p>编号序列抵达终点，也抵达新的起点。联邦议会以 91% 的赞成票通过准入案。</p></div>
+      </li>
+      <li>
+        <div class="timeline__year">10680.1205<span>今天</span></div>
+        <div class="timeline__body"><h3>此刻</h3><p>一千零八十一个宇宙，数十亿艘时空舰船，一份仍在被阅读的宪章。</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<div class="container"><div class="section-line"></div></div>
+
+<section class="section" id="governance">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div>
+        <span class="sec-head__index">02 / Governance</span>
+        <h2>联邦如何运转</h2>
+      </div>
+      <p class="sec-head__lead">联邦不设「中央宇宙」。权力被分散在议会、总统、法院与各成员宇宙之间，任何单一机构都无法独自决定联邦的方向。</p>
+    </div>
+    <div class="org-grid">
+      <article class="org reveal">
+        <span class="org__no">Org. 01</span>
+        <h3>联邦议会</h3>
+        <p>最高立法机关，由各成员宇宙依其宪制程序选派的代表组成。战争、条约、预算与新成员准入，均须经议会表决。</p>
+      </article>
+      <article class="org reveal" data-delay="1">
+        <span class="org__no">Org. 02</span>
+        <h3>联邦总统</h3>
+        <p>联邦元首与武装力量最高统帅，由议会选举产生，任期五年。总统府设于巴黎，向议会负责。</p>
+      </article>
+      <article class="org reveal" data-delay="2">
+        <span class="org__no">Org. 03</span>
+        <h3>联邦最高法院</h3>
+        <p>宪章的最终解释者。法官独立行使审判权，只对宪章负责。任何联邦机构的行为均受司法审查。</p>
+      </article>
+      <article class="org reveal">
+        <span class="org__no">Org. 04</span>
+        <h3>星际舰队</h3>
+        <p>联邦的探索与防务力量。首要使命是和平探索、科学考察与紧急救援；不介入成员内部政治。</p>
+      </article>
+      <article class="org reveal" data-delay="1">
+        <span class="org__no">Org. 05</span>
+        <h3>时空管理局</h3>
+        <p>独立于星际舰队的时相机构，负责观测、校准与收束时间线。统辖数十亿艘时空舰船。</p>
+      </article>
+      <article class="org reveal" data-delay="2">
+        <span class="org__no">Org. 06</span>
+        <h3>宇宙事务院</h3>
+        <p>协调跨宇宙交通、贸易、移民与灾难救援。所有永久性跨宇宙通道，均须由其审核并经议会授权。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="section-line"></div></div>
+
+<section class="section" id="multiverse">
+  <div class="container">
+    <div class="split">
+      <div class="split__copy reveal">
+        <span class="sec-head__index">03 / One Thousand &amp; Eighty-One</span>
+        <h2 style="font-size:clamp(28px,3.4vw,44px);line-height:1.3;margin-top:12px">以宇宙为单位的<br><em style="color:var(--blue-3)">共同体</em></h2>
+        <p>联邦的疆域不以星系计，而以宇宙计。每一个成员宇宙保留自己的物理常数、历史与文明形态，通过「量子锚」与联邦中枢相连。</p>
+        <p>宇宙编号 U-0001 至 U-1081，按加入顺序排列。编号不是等级，只是档案。第 1,081 号宇宙的加入，让这个序列第一次抵达它名字里的数字。</p>
+        <p>跨宇宙航行由宇宙事务院管理；永久通道须经议会授权。时空管理局则负责确保这些通道，不会成为时间线扰动的入口。</p>
+        <ul class="milestones">
+          <li><b>U-0001</b><span>银河系 · 联邦创始宇宙</span></li>
+          <li><b>U-0512</b><span>首个与光明神殿建立外交关系的宇宙</span></li>
+          <li><b>U-1081</b><span>最新成员 · 星历 10680.1128 加入</span></li>
+        </ul>
+      </div>
+      <div class="multiverse reveal" data-delay="1">
+        <svg viewBox="0 0 560 560" fill="none" aria-hidden="true">
+          <defs>
+            <radialGradient id="mcore" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#8fe3ff" stop-opacity=".35"/>
+              <stop offset="70%" stop-color="#2f6fd0" stop-opacity=".1"/>
+              <stop offset="100%" stop-color="#2f6fd0" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <circle cx="280" cy="280" r="250" stroke="#8fb7e8" stroke-opacity=".08"/>
+          <circle cx="280" cy="280" r="268" stroke="#8fb7e8" stroke-opacity=".05" stroke-dasharray="2 10"/>
+          <g class="orbit orbit--slow">
+            <ellipse cx="280" cy="280" rx="230" ry="230" stroke="#8fb7e8" stroke-opacity=".16" stroke-dasharray="1 7"/>
+            <ellipse cx="280" cy="280" rx="190" ry="190" stroke="#8fb7e8" stroke-opacity=".13" stroke-dasharray="20 14"/>
+          </g>
+          <g class="orbit orbit--rev">
+            <ellipse cx="280" cy="280" rx="150" ry="150" stroke="#8fb7e8" stroke-opacity=".2" stroke-dasharray="1 6"/>
+            <ellipse cx="280" cy="280" rx="108" ry="108" stroke="#dfb878" stroke-opacity=".22"/>
+          </g>
+          <g fill="#8fe3ff">
+            <circle cx="280" cy="50" r="2.4" fill-opacity=".8"/>
+            <circle cx="456" cy="148" r="2" fill-opacity=".6"/>
+            <circle cx="486" cy="332" r="2.6" fill-opacity=".75"/>
+            <circle cx="388" cy="474" r="2" fill-opacity=".55"/>
+            <circle cx="176" cy="470" r="2.4" fill-opacity=".7"/>
+            <circle cx="74" cy="330" r="2" fill-opacity=".5"/>
+            <circle cx="112" cy="136" r="2.6" fill-opacity=".8"/>
+            <circle cx="230" cy="86" r="1.6" fill-opacity=".5"/>
+            <circle cx="430" cy="238" r="1.8" fill-opacity=".6"/>
+            <circle cx="342" cy="408" r="1.6" fill-opacity=".5"/>
+            <circle cx="156" cy="388" r="1.8" fill-opacity=".55"/>
+            <circle cx="92" cy="222" r="1.6" fill-opacity=".5"/>
+            <circle cx="352" cy="120" r="2.2" fill-opacity=".7"/>
+            <circle cx="446" cy="416" r="1.8" fill-opacity=".5"/>
+            <circle cx="130" cy="300" r="1.6" fill-opacity=".45"/>
+          </g>
+          <g fill="#dfb878">
+            <circle cx="280" cy="188" r="2.8"/>
+            <circle cx="356" cy="322" r="2.4"/>
+            <circle cx="200" cy="342" r="2.2"/>
+          </g>
+          <circle cx="280" cy="280" r="70" fill="url(#mcore)"/>
+          <circle cx="280" cy="280" r="46" stroke="#8fe3ff" stroke-opacity=".5"/>
+          <circle cx="280" cy="280" r="46" stroke="#8fe3ff" stroke-opacity=".2" stroke-dasharray="3 5"/>
+          <circle cx="280" cy="280" r="3.4" fill="#cfe4ff"/>
+          <text x="280" y="536" text-anchor="middle" fill="#8fb7e8" fill-opacity=".45" font-family="Bahnschrift, sans-serif" font-size="9" letter-spacing="4">QUANTUM ANCHOR NETWORK · U-0001 — U-1081</text>
+        </svg>
+        <div class="orbits-num"><b>1,081</b><span>Universes</span></div>
+      </div>
+    </div>
+    <div class="stat-band reveal" style="margin-top:clamp(40px,5vw,72px)">
+      <div class="stat">
+        <div class="stat__num"><span data-count="1081">1,081</span></div>
+        <div class="stat__label">成员宇宙编号</div>
+        <span class="stat__en">Member Universes</span>
+      </div>
+      <div class="stat">
+        <div class="stat__num"><span data-count="12">12</span></div>
+        <div class="stat__label">常任理事宇宙</div>
+        <span class="stat__en">Permanent Council</span>
+      </div>
+      <div class="stat">
+        <div class="stat__num"><span data-count="47">47</span></div>
+        <div class="stat__label">稳定跨宇宙通道</div>
+        <span class="stat__en">Stable Corridors</span>
+      </div>
+      <div class="stat">
+        <div class="stat__num"><span data-count="10680">10,680</span></div>
+        <div class="stat__label">联邦纪年（地球年）</div>
+        <span class="stat__en">Years Since Founding</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="section-line"></div></div>
+
+<section class="section" id="leaders">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div>
+        <span class="sec-head__index">04 / Leaders</span>
+        <h2>两个名字，<br><em>一万年的重量</em></h2>
+      </div>
+      <p class="sec-head__lead">联邦的档案里，星尘与星寂并不常被并列。一个属于开始，一个属于延续；一个被写进教科书，一个拒绝被写进任何教科书。</p>
+    </div>
+    <div class="people-grid">
+      <article class="person reveal">
+        <div class="person__portrait" data-glyph="尘" aria-hidden="true">
+          <svg viewBox="0 0 200 200" fill="none">
+            <circle cx="100" cy="100" r="62" stroke="#8fe3ff" stroke-opacity=".55"/>
+            <circle cx="100" cy="100" r="44" stroke="#8fe3ff" stroke-opacity=".28" stroke-dasharray="2 6"/>
+            <circle cx="100" cy="100" r="80" stroke="#8fe3ff" stroke-opacity=".18" stroke-dasharray="1 9"/>
+            <path d="M100 34 106 84 156 100 106 116 100 166 94 116 44 100 94 84Z" fill="#cfe4ff" fill-opacity=".9"/>
+            <circle cx="100" cy="100" r="7" fill="#04101d"/>
+            <path d="M28 100h26M146 100h26M100 28v22M100 150v22" stroke="#8fe3ff" stroke-opacity=".6"/>
+          </svg>
+        </div>
+        <div class="person__body">
+          <span class="person__role">Founder · 联邦创立者</span>
+          <h3 class="person__name">星尘 <span>STARDUST</span></h3>
+          <p class="person__quote">「我们不是星空的征服者，而是星光的保管人。」</p>
+          <p class="person__desc">公元 2161 年，星尘在旧金山主持了联邦的成立，并成为《联邦宪章》的第一位签署者。此后万年，其名成为联邦最高荣誉的象征；每五年，议会都会在星尘纪念日重读宪章序言。联邦官方传记只记录了其公开身份，关于星尘的私人历史，至今仍是最高等级档案。</p>
+          <div class="person__meta"><span>首任议长</span><span>宪章签署人</span><span>联邦之父</span><span>档案等级 Ω</span></div>
+        </div>
+      </article>
+      <article class="person reveal" data-delay="1">
+        <div class="person__portrait" data-glyph="寂" aria-hidden="true">
+          <svg viewBox="0 0 200 200" fill="none">
+            <circle cx="100" cy="100" r="70" stroke="#dfb878" stroke-opacity=".55"/>
+            <circle cx="100" cy="100" r="70" stroke="#dfb878" stroke-opacity=".2" stroke-dasharray="30 18"/>
+            <path d="M100 30v140M70 60h60M70 140h60" stroke="#dfb878" stroke-opacity=".55"/>
+            <path d="M100 40 112 100 100 160 88 100Z" fill="#f0d6a8" fill-opacity=".18" stroke="#f0d6a8" stroke-opacity=".8"/>
+            <circle cx="100" cy="100" r="5" fill="#f0d6a8"/>
+            <circle cx="100" cy="30" r="3" fill="#f0d6a8"/>
+            <circle cx="100" cy="170" r="3" fill="#f0d6a8"/>
+          </svg>
+        </div>
+        <div class="person__body">
+          <span class="person__role">Director · 时空管理局局长</span>
+          <h3 class="person__name">星寂 <span>STAR SILENCE</span></h3>
+          <p class="person__quote">「时间不需要被统治，只需要被守护。」</p>
+          <p class="person__desc">时空管理局现任局长。掌管数十亿艘游弋于时间线中的时空舰船，负责观测、校准与收束一切可能撕裂因果的扰动。极少公开露面；联邦议会每年仅收到一份由其签署的《时间线年报》。有议员曾提议为星寂立传，提案在程序上「因故搁置」。</p>
+          <div class="person__meta"><span>时间线守护者</span><span>数十亿时空舰</span><span>拒绝一切采访</span><span>档案等级 Ω</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="section-line"></div></div>
+
+<section class="section" id="allies">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div>
+        <span class="sec-head__index">05 / Allies</span>
+        <h2>以宇宙为尺度的<br><em>对话者</em></h2>
+      </div>
+      <p class="sec-head__lead">联邦与它们之间没有从属关系，只有协定。三份文件、两种尺度、一个共同的前提：任何文明都不应被吞并。</p>
+    </div>
+    <div class="ally-grid">
+      <article class="ally reveal">
+        <div class="ally__sigil" aria-hidden="true">
+          <svg viewBox="0 0 200 200" fill="none">
+            <circle cx="100" cy="100" r="86" stroke="#dfb878" stroke-opacity=".35"/>
+            <circle cx="100" cy="100" r="66" stroke="#dfb878" stroke-opacity=".2"/>
+            <g stroke="#f0d6a8" stroke-opacity=".55">
+              <path d="M100 14v172M14 100h172M38 38l124 124M162 38 38 162"/>
+            </g>
+            <circle cx="100" cy="100" r="26" fill="#dfb878" fill-opacity=".18" stroke="#f0d6a8" stroke-opacity=".8"/>
+            <circle cx="100" cy="100" r="8" fill="#f0d6a8"/>
+          </svg>
+        </div>
+        <div class="ally__head">
+          <div><h3 class="ally__name">欧洛巴士<span>Aurobas · 无上光神</span></h3></div>
+        </div>
+        <p class="ally__title">光明神殿 · 890 个宇宙的最高统治者</p>
+        <p class="ally__desc">统辖 890 个宇宙。其治下的生灵与神明，皆在光的沐浴中生活。光明神殿是欧洛巴士的政府，主殿占地相当于一座现代一线城市，是已知宇宙中最大的单一建筑体。联邦与神殿以互不干涉、相互尊重为原则，维持着跨越 890 个宇宙的边界协定。双方在「光是否应被传播」这一问题上保留各自立场，但不以武力相向。</p>
+        <div class="ally__stats">
+          <div><b>890</b><span>统辖宇宙</span></div>
+          <div><b>1</b><span>神殿都市</span></div>
+          <div><b>光</b><span>最高信仰</span></div>
+        </div>
+      </article>
+      <article class="ally ally--balance reveal" data-delay="1">
+        <div class="ally__sigil" aria-hidden="true">
+          <svg viewBox="0 0 200 200" fill="none">
+            <circle cx="100" cy="100" r="84" stroke="#8fe3ff" stroke-opacity=".3"/>
+            <path d="M100 26c34 24 34 52 0 74s-34 50 0 74" stroke="#8fe3ff" stroke-opacity=".75"/>
+            <path d="M100 26c-34 24-34 52 0 74s34 50 0 74" stroke="#8fe3ff" stroke-opacity=".4"/>
+            <circle cx="100" cy="100" r="6" fill="#8fe3ff"/>
+            <circle cx="100" cy="26" r="3" fill="#8fe3ff"/>
+            <circle cx="100" cy="174" r="3" fill="#8fe3ff"/>
+            <path d="M40 100h120" stroke="#8fe3ff" stroke-opacity=".18" stroke-dasharray="3 7"/>
+          </svg>
+        </div>
+        <div class="ally__head">
+          <div><h3 class="ally__name">互<span>Mutual · 均衡意志</span></h3></div>
+        </div>
+        <p class="ally__title">均衡意志的代表 · 新生合作纪元</p>
+        <p class="ally__desc">名字就是「互」。均衡意志的代表，亲手创建了两个宇宙，其属下另创建了约两百个宇宙。联邦与「互」的合作刚刚开始：双方在均衡之海建立了第一座联合观测站，以对等与可持续为原则，尝试一种前所未有的大尺度共治。第一份《均衡协定》于星历 10680.1121 生效，有效期一百年。</p>
+        <div class="ally__stats">
+          <div><b>2</b><span>亲手创造</span></div>
+          <div><b>200+</b><span>所辖宇宙</span></div>
+          <div><b>100</b><span>协定年数</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight" id="contact">
+  <div class="container">
+    <div class="quote-panel reveal">
+      <span class="kicker">Contact the Federation</span>
+      <h2 style="font-size:clamp(26px,3vw,38px);margin-top:14px">联络联邦</h2>
+      <p style="margin-top:16px;max-width:44em;color:var(--ink-3);font-size:15px">无论你代表一个世界、一个宇宙，或只是想说一句「你好」，联邦的通讯阵列始终开启。</p>
+      <div class="org-grid" style="margin-top:30px;grid-template-columns:repeat(3,1fr)">
+        <div class="org" style="background:transparent">
+          <span class="org__no">Press</span>
+          <h3>联邦信息总署</h3>
+          <p>新闻发布、公报核验与媒体联络。<br><span class="ice">press@uegov.world</span></p>
+        </div>
+        <div class="org" style="background:transparent">
+          <span class="org__no">Citizens</span>
+          <h3>公民服务</h3>
+          <p>跨宇宙旅行、居留与成员资格咨询。<br><span class="ice">citizens@uegov.world</span></p>
+        </div>
+        <div class="org" style="background:transparent">
+          <span class="org__no">Temporal</span>
+          <h3>时间线异常举报</h3>
+          <p>发现时间线扰动或非法跃迁痕迹。<br><span class="ice">temporal@uegov.world</span></p>
+        </div>
+      </div>
+      <p class="note" style="margin-top:24px">以上通讯地址为同人设定示例，不对应现实机构。</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="星际联邦 · 首页">
+          <span class="brand-mark" aria-hidden="true"><img src="assets/img/federation-mark.png" alt="" width="34" height="34"></span>
+          <span class="brand-text">
+            <strong>星际联邦</strong>
+            <em>UNITED FEDERATION OF PLANETS</em>
+          </span>
+        </a>
+        <p>跨越一千零八十一个宇宙的文明联合体。以和平、探索与相互尊重为基石，星际联邦与一切愿在星光下共存的世界同行。</p>
+        <p class="note" style="margin-top:12px">首都 · 地球 巴黎｜议会 · 旧金山｜星历 10680.1205 · 公元 10680.12.05</p>
+      </div>
+      <div class="footer-col">
+        <h3>联邦机构</h3>
+        <a href="starfleet.html">星际舰队</a>
+        <a href="academy.html">星际舰队学院</a>
+        <a href="temporal.html">时空管理局</a>
+        <a href="federation.html#governance">联邦议会</a>
+        <a href="federation.html#governance">联邦最高法院</a>
+      </div>
+      <div class="footer-col">
+        <h3>档案与文献</h3>
+        <a href="charter.html">星际联邦宪章</a>
+        <a href="ships.html">星舰图鉴</a>
+        <a href="warp.html">曲速推进系统</a>
+        <a href="federation.html#multiverse">一千零八十一个宇宙</a>
+        <a href="federation.html#allies">合作势力</a>
+      </div>
+      <div class="footer-col">
+        <h3>联络</h3>
+        <a href="federation.html#contact">联邦信息总署</a>
+        <a href="academy.html">星际舰队学院招生</a>
+        <a href="temporal.html#report">时间线异常举报</a>
+        <a href="index.html#archive">影像档案</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-word" aria-hidden="true">UNITED FEDERATION OF PLANETS</div>
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 星历 10680 · 星际联邦信息总署 · 本网站为《星际迷航》同人设定项目，非官方站点。</span>
+      <span>STAR TREK 及相关设定版权归 Paramount / CBS 所有 · <a href="charter.html#colophon">档案说明</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="返回顶部">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

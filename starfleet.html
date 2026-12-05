@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星际舰队 · Starfleet</title>
+<meta name="description" content="星际舰队官方网站：使命、组织、七十九型现役舰级与星际舰队学院。">
+<meta name="theme-color" content="#04070e">
+<meta property="og:title" content="星际舰队 · Starfleet">
+<meta property="og:description" content="星际舰队官方网站：使命、组织、七十九型现役舰级与星际舰队学院。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/federation-flag-1200.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/img/federation-mark-256.png">
+<script>document.documentElement.classList.add("js");</script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-starfleet">
+<a class="skip-link" href="#main">跳至主要内容</a>
+<canvas class="starfield" id="starfield" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="lcars-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="星际联邦 · 首页">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/img/federation-mark.png" alt="" width="34" height="34"></span>
+      <span class="brand-text">
+        <strong>星际联邦</strong>
+        <em>UNITED FEDERATION OF PLANETS</em>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="federation.html">联邦概况</a>
+      <a href="starfleet.html" class="is-active">星际舰队</a>
+      <a href="ships.html">星舰图鉴</a>
+      <a href="academy.html">星际舰队学院</a>
+      <a href="charter.html">联邦宪章</a>
+      <a href="temporal.html">时空管理局</a>
+    </nav>
+
+    <div class="header-meta">
+      <div class="stardate-mini">
+        <span>STARDATE 星历</span>
+        <b>10680.1205</b>
+      </div>
+      <div class="stardate-mini">
+        <span>EARTH TIME 地球时间</span>
+        <b data-clock>--:--:--</b>
+      </div>
+    </div>
+
+    <button class="menu-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navOverlay">
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<div class="nav-overlay" id="navOverlay" aria-hidden="true">
+  <nav class="nav-overlay__list" aria-label="移动端导航">
+    <a href="index.html"><span>01</span>首页</a>
+      <a href="federation.html"><span>02</span>联邦概况</a>
+      <a href="starfleet.html" class="is-active"><span>03</span>星际舰队</a>
+      <a href="ships.html"><span>04</span>星舰图鉴</a>
+      <a href="academy.html"><span>05</span>星际舰队学院</a>
+      <a href="charter.html"><span>06</span>联邦宪章</a>
+      <a href="temporal.html"><span>07</span>时空管理局</a>
+  </nav>
+  <div class="nav-overlay__foot">
+    <span>STARDATE 10680.1205</span>
+    <span>UEgov.world</span>
+  </div>
+</div>
+
+<main id="main">
+<section class="page-hero sf-hero">
+  <div class="page-hero__bg">
+    <img src="assets/img/nebula-hero.jpg" alt="" aria-hidden="true" width="2200" height="1240">
+  </div>
+  <div class="container sf-hero__grid">
+    <div>
+      <nav class="breadcrumb" aria-label="面包屑"><a href="index.html">首页</a><i>/</i><span>星际舰队</span></nav>
+      <div class="page-hero__title">
+        <h1>星际舰队</h1>
+        <span class="en">STARFLEET<br>UNITED FEDERATION OF PLANETS</span>
+      </div>
+      <p class="page-hero__lead">探索未知，守护联邦，联结世界。星际舰队是联邦的探索与防务力量，也是《星际联邦宪章》在星海之间的执行者。</p>
+      <div class="page-hero__meta">
+        <span>成立 <b>2161</b></span>
+        <span>司令部 <b>旧金山</b></span>
+        <span>现役星舰 <b>38,000+</b></span>
+        <span>部署宇宙 <b>1,081</b></span>
+      </div>
+      <div class="hero__actions" style="margin-top:26px">
+        <a class="btn btn--primary" href="ships.html">浏览星舰图鉴
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12h14M12 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn" href="academy.html">学院招生</a>
+      </div>
+    </div>
+    <div class="sf-hero__mark">
+      <img src="assets/img/starfleet-logo.jpg" alt="星际舰队徽标：德尔塔箭头与环绕轨道" width="900" height="899">
+    </div>
+  </div>
+</section>
+
+<section class="section" id="mission">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div>
+        <span class="sec-head__index">01 / Mission</span>
+        <h2>三件事，<br><em>做了整整一万年</em></h2>
+      </div>
+      <p class="sec-head__lead">星际舰队不设「征服部」。它的全部职能，可以压缩成三个动词：探索、守护、联结。</p>
+    </div>
+    <div class="mission-grid">
+      <article class="mission reveal">
+        <div class="mission__icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+            <circle cx="24" cy="24" r="19"/>
+            <circle cx="24" cy="24" r="9" stroke-opacity=".5"/>
+            <path d="M24 3v7M24 38v7M3 24h7M38 24h7"/>
+            <path d="M24 17l2.4 5.2L32 24l-5.6 1.8L24 31l-2.4-5.2L16 24l5.6-1.8L24 17Z" fill="currentColor" fill-opacity=".25"/>
+          </svg>
+        </div>
+        <h3>探索 / To Explore</h3>
+        <p>寻找新的世界与新文明，测绘星图，记录一切值得被记录的。探索是舰队的默认状态，而非特殊任务。</p>
+      </article>
+      <article class="mission reveal" data-delay="1">
+        <div class="mission__icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+            <path d="M24 4 41 11v13c0 10-7 17-17 21-10-4-17-11-17-21V11L24 4Z"/>
+            <path d="M16 24l6 6 11-12" stroke-opacity=".8"/>
+          </svg>
+        </div>
+        <h3>守护 / To Defend</h3>
+        <p>保护联邦成员与一切需要帮助的生命。舰队从不主动挑起战争，但当谈判失效时，它必须有能力站在最前面。</p>
+      </article>
+      <article class="mission reveal" data-delay="2">
+        <div class="mission__icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+            <circle cx="18" cy="20" r="10"/>
+            <circle cx="30" cy="28" r="10" stroke-opacity=".7"/>
+            <path d="M18 30v10M10 40h16M30 18V8M22 8h16" stroke-opacity=".5"/>
+          </svg>
+        </div>
+        <h3>联结 / To Connect</h3>
+        <p>在文明之间架设通道：外交、贸易、救援、知识共享。联邦的每一段新航路，最终都通向另一张谈判桌。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="section-line"></div></div>
+
+<section class="section" id="structure">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div>
+        <span class="sec-head__index">02 / Organization</span>
+        <h2>舰队的六个支点</h2>
+      </div>
+      <p class="sec-head__lead">星际舰队司令部向联邦议会与总统负责。它的每一道命令，都必须能够被宪章与法庭检验。</p>
+    </div>
+    <div class="org-grid">
+      <article class="org reveal">
+        <span class="org__no">Division 01</span>
+        <h3>星际舰队司令部</h3>
+        <p>设于旧金山。负责舰队调度、战略规划与跨宇宙部署，由舰队总司令领导。</p>
+      </article>
+      <article class="org reveal" data-delay="1">
+        <span class="org__no">Division 02</span>
+        <h3>星际舰队学院</h3>
+        <p>联邦军官的摇篮。四年制，本部位于旧金山；32 世纪起，雅典娜号成为学院的移动校区。</p>
+      </article>
+      <article class="org reveal" data-delay="2">
+        <span class="org__no">Division 03</span>
+        <h3>工程兵团</h3>
+        <p>星舰设计、船坞建造与灾难工程。宪法级到宇宙级的每一根龙骨，都出自他们之手。</p>
+      </article>
+      <article class="org reveal">
+        <span class="org__no">Division 04</span>
+        <h3>医疗队</h3>
+        <p>舰上医疗、流行病学与跨物种生物学。舰队医生的誓言是：先救人，再问立场。</p>
+      </article>
+      <article class="org reveal" data-delay="1">
+        <span class="org__no">Division 05</span>
+        <h3>科学部</h3>
+        <p>天体物理、异星生物学与时空理论。科学官是舰桥上唯一有权对舰长说「不」的人。</p>
+      </article>
+      <article class="org reveal" data-delay="2">
+        <span class="org__no">Division 06</span>
+        <h3>时空舰队</h3>
+        <p>与时空管理局协同行动的时间线舰艇部队。其存在本身，属于联邦最高机密。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="stat-band reveal">
+      <div class="stat">
+        <div class="stat__num"><span data-count="38000">38,000</span><small>+</small></div>
+        <div class="stat__label">现役星舰</div>
+        <span class="stat__en">Active Starships</span>
+      </div>
+      <div class="stat">
+        <div class="stat__num"><span data-count="210">210</span><small>百万</small></div>
+        <div class="stat__label">在册军官与船员</div>
+        <span class="stat__en">Officers &amp; Crew</span>
+      </div>
+      <div class="stat">
+        <div class="stat__num"><span data-count="1081">1,081</span></div>
+        <div class="stat__label">部署宇宙</div>
+        <span class="stat__en">Deployed Universes</span>
+      </div>
+      <div class="stat">
+        <div class="stat__num"><span data-count="79">79</span></div>
+        <div class="stat__label">在册舰级</div>
+        <span class="stat__en">Active Classes</span>
+      </div>
+    </div>
+    <p class="note reveal" style="margin-top:16px">以上为本站设定数据，用于呈现联邦舰队的整体规模；正史作品未给出对应统计。</p>
+  </div>
+</section>
+
+<section class="section" id="classes">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div>
+        <span class="sec-head__index">03 / Starship Classes</span>
+        <h2>七十九型现役舰级</h2>
+      </div>
+      <p class="sec-head__lead">从 23 世纪的宪法级，到 32 世纪的柯克级。点击任意舰级，进入完整的舰船档案。</p>
+    </div>
+    <div class="fleet-grid">
+      <a class="ship-card ship-card--compact reveal" href="ships.html#constitution" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/constitution.svg" alt="宪法级（Constitution）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-001</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>宪法级</b><span>Constitution</span></div>
+        <div class="ship-card__role">重型巡洋舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NCC-1700</span></div>
+      </div>
+    </a>
+<a class="ship-card ship-card--compact reveal" href="ships.html#miranda" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/miranda.svg" alt="米兰达级（Miranda）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-002</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>米兰达级</b><span>Miranda</span></div>
+        <div class="ship-card__role">轻型巡洋舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NCC-1864</span></div>
+      </div>
+    </a>
+<a class="ship-card ship-card--compact reveal" href="ships.html#akira" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/akira.svg" alt="明级（Akira）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-003</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>明级</b><span>Akira</span></div>
+        <div class="ship-card__role">打击巡洋舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NX-62497</span></div>
+      </div>
+    </a>
+<a class="ship-card ship-card--compact reveal" href="ships.html#nebula" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/nebula.svg" alt="星云级（Nebula）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-004</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>星云级</b><span>Nebula</span></div>
+        <div class="ship-card__role">科学巡洋舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NCC-60147</span></div>
+      </div>
+    </a>
+<a class="ship-card ship-card--compact reveal" href="ships.html#excelsior" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/excelsior.svg" alt="精进级（Excelsior）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-005</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>精进级</b><span>Excelsior</span></div>
+        <div class="ship-card__role">战列巡洋舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NX-2000</span></div>
+      </div>
+    </a>
+<a class="ship-card ship-card--compact reveal" href="ships.html#galaxy" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/galaxy.svg" alt="银河级（Galaxy）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-006</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>银河级</b><span>Galaxy</span></div>
+        <div class="ship-card__role">探索巡洋舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NCC-70637</span></div>
+      </div>
+    </a>
+<a class="ship-card ship-card--compact reveal" href="ships.html#defiant" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/defiant.svg" alt="无畏级（Defiant）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-007</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>无畏级</b><span>Defiant</span></div>
+        <div class="ship-card__role">战术护卫舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NX-74205</span></div>
+      </div>
+    </a>
+<a class="ship-card ship-card--compact reveal" href="ships.html#intrepid" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/intrepid.svg" alt="探险者级（Intrepid）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-008</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>探险者级</b><span>Intrepid</span></div>
+        <div class="ship-card__role">远程探索舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NCC-74600</span></div>
+      </div>
+    </a>
+<a class="ship-card ship-card--compact reveal" href="ships.html#sovereign" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/sovereign.svg" alt="元首级（Sovereign）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-009</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>元首级</b><span>Sovereign</span></div>
+        <div class="ship-card__role">旗舰战列舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NX-73811</span></div>
+      </div>
+    </a>
+<a class="ship-card ship-card--compact reveal" href="ships.html#prometheus" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/prometheus.svg" alt="普罗米修斯级（Prometheus）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-010</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>普罗米修斯级</b><span>Prometheus</span></div>
+        <div class="ship-card__role">战列巡洋舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NX-59650</span></div>
+      </div>
+    </a>
+<a class="ship-card ship-card--compact reveal" href="ships.html#odyssey" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/odyssey.svg" alt="奥德赛级（Odyssey）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-011</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>奥德赛级</b><span>Odyssey</span></div>
+        <div class="ship-card__role">旗舰探索舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>NCC-1701-F</span></div>
+      </div>
+    </a>
+<a class="ship-card ship-card--compact reveal" href="ships.html#athena" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/athena.svg" alt="雅典娜号（USS Athena）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-012</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>雅典娜号</b><span>USS Athena</span></div>
+        <div class="ship-card__role">训练舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NCC-82001（暂定）</span></div>
+      </div>
+    </a>
+    </div>
+    <p class="note reveal" style="margin-top:22px">以上为十二型代表舰级。舰级资料综合正史剧集、《星际迷航 Online》、开尔文时间线与爱好者扩展设定；设定来源已在档案中标明。</p>
+    <div style="margin-top:26px" class="reveal"><a class="link-arrow" href="ships.html">查看全部 79 型星舰档案
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12h14M12 6l6 6-6 6"/></svg>
+    </a></div>
+  </div>
+</section>
+
+<div class="container"><div class="section-line"></div></div>
+
+<section class="section" id="athena">
+  <div class="container">
+    <div class="split">
+      <figure class="figure reveal">
+        <div class="figure__frame figure__frame--contain">
+          <img src="assets/img/ships/athena.svg" alt="雅典娜号训练舰俯视图解" loading="lazy" width="800" height="480">
+          <div class="figure__chip"><b>NCC-82001</b><span>星际舰队学院<i>USS Athena</i></span></div>
+        </div>
+        <figcaption><span>雅典娜号 · 32 世纪训练舰</span><b>SC-14</b></figcaption>
+      </figure>
+      <div class="split__copy reveal" data-delay="1">
+        <span class="sec-head__index">04 / USS Athena</span>
+        <h2 style="font-size:clamp(28px,3.4vw,42px);line-height:1.3;margin-top:12px">整座学院，<br><em style="color:var(--blue-3)">就是一艘星舰</em></h2>
+        <p>雅典娜号是《星际迷航：星际舰队学院》中的训练舰，也是学院本身的移动校区。它停泊在旧金山湾，与学院本部相连；当学员需要真正的深空经验时，它会带着整座校园启航。</p>
+        <p>在 32 世纪，联邦刚从「大 Burn」的创伤中恢复。雅典娜号承载的不只是学员，更是一个文明重新出发的意愿：把课堂搬到星海之间，让下一代在真实的黑暗里学会发光。</p>
+        <dl class="data-list" style="margin-top:26px">
+          <div><dt>舰名</dt><dd>雅典娜号 USS Athena</dd></div>
+          <div><dt>注册号</dt><dd>NCC-82001（本站暂定）</dd></div>
+          <div><dt>舰级</dt><dd>训练舰 · 学院移动校区</dd></div>
+          <div><dt>驻地</dt><dd>地球 · 旧金山湾</dd></div>
+          <div><dt>隶属</dt><dd>星际舰队学院</dd></div>
+          <div><dt>舰长</dt><dd>纳赫拉·阿克（Nahla Ake）</dd></div>
+        </dl>
+        <p class="note" style="margin-top:14px">雅典娜号与纳赫拉·阿克舰长出自《星际迷航：星际舰队学院》（2026）；该舰注册号在剧中未公开，此处为本站暂定。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight" id="academy-teaser">
+  <div class="container">
+    <div class="quote-panel reveal">
+      <div class="split" style="align-items:center">
+        <div>
+          <span class="kicker">Starfleet Academy · Est. 2161</span>
+          <h2 style="font-size:clamp(28px,3.6vw,44px);margin-top:14px">成为舰队的一员</h2>
+          <p style="margin-top:16px;max-width:40em;color:var(--ink-3);font-size:15.5px">星际舰队学院每年向一千零八十一个宇宙开放招生。我们不问你来自哪里，只问你愿意为谁走得更远。学院官网现已上线：四条轨道、雅典娜号、校园生活与入学考试。</p>
+          <div class="cta__actions" style="margin-top:26px">
+            <a class="btn btn--gold" href="academy.html">进入星际舰队学院
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12h14M12 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn" href="ships.html">先看看你将登上的船</a>
+          </div>
+        </div>
+        <figure class="figure" style="margin:0">
+          <div class="figure__frame"><img src="assets/img/academy-hq.jpg" alt="星际舰队学院总部与旧金山城市天际线" loading="lazy" width="1800" height="1012"></div>
+          <figcaption><span>星际舰队学院 · 旧金山</span><b>Academy HQ</b></figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="星际联邦 · 首页">
+          <span class="brand-mark" aria-hidden="true"><img src="assets/img/federation-mark.png" alt="" width="34" height="34"></span>
+          <span class="brand-text">
+            <strong>星际联邦</strong>
+            <em>UNITED FEDERATION OF PLANETS</em>
+          </span>
+        </a>
+        <p>跨越一千零八十一个宇宙的文明联合体。以和平、探索与相互尊重为基石，星际联邦与一切愿在星光下共存的世界同行。</p>
+        <p class="note" style="margin-top:12px">首都 · 地球 巴黎｜议会 · 旧金山｜星历 10680.1205 · 公元 10680.12.05</p>
+      </div>
+      <div class="footer-col">
+        <h3>联邦机构</h3>
+        <a href="starfleet.html">星际舰队</a>
+        <a href="academy.html">星际舰队学院</a>
+        <a href="temporal.html">时空管理局</a>
+        <a href="federation.html#governance">联邦议会</a>
+        <a href="federation.html#governance">联邦最高法院</a>
+      </div>
+      <div class="footer-col">
+        <h3>档案与文献</h3>
+        <a href="charter.html">星际联邦宪章</a>
+        <a href="ships.html">星舰图鉴</a>
+        <a href="warp.html">曲速推进系统</a>
+        <a href="federation.html#multiverse">一千零八十一个宇宙</a>
+        <a href="federation.html#allies">合作势力</a>
+      </div>
+      <div class="footer-col">
+        <h3>联络</h3>
+        <a href="federation.html#contact">联邦信息总署</a>
+        <a href="academy.html">星际舰队学院招生</a>
+        <a href="temporal.html#report">时间线异常举报</a>
+        <a href="index.html#archive">影像档案</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-word" aria-hidden="true">UNITED FEDERATION OF PLANETS</div>
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 星历 10680 · 星际联邦信息总署 · 本网站为《星际迷航》同人设定项目，非官方站点。</span>
+      <span>STAR TREK 及相关设定版权归 Paramount / CBS 所有 · <a href="charter.html#colophon">档案说明</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="返回顶部">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

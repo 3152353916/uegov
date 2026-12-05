@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星际联邦宪章 · Charter of the United Federation of Planets</title>
+<meta name="description" content="《星际联邦宪章》全文：序言、基本权利、联邦机构、时间线与多元宇宙条款。">
+<meta name="theme-color" content="#04070e">
+<meta property="og:title" content="星际联邦宪章 · Charter of the United Federation of Planets">
+<meta property="og:description" content="《星际联邦宪章》全文：序言、基本权利、联邦机构、时间线与多元宇宙条款。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/federation-flag-1200.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/img/federation-mark-256.png">
+<script>document.documentElement.classList.add("js");</script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-charter">
+<a class="skip-link" href="#main">跳至主要内容</a>
+<canvas class="starfield" id="starfield" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="lcars-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="星际联邦 · 首页">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/img/federation-mark.png" alt="" width="34" height="34"></span>
+      <span class="brand-text">
+        <strong>星际联邦</strong>
+        <em>UNITED FEDERATION OF PLANETS</em>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="federation.html">联邦概况</a>
+      <a href="starfleet.html">星际舰队</a>
+      <a href="ships.html">星舰图鉴</a>
+      <a href="academy.html">星际舰队学院</a>
+      <a href="charter.html" class="is-active">联邦宪章</a>
+      <a href="temporal.html">时空管理局</a>
+    </nav>
+
+    <div class="header-meta">
+      <div class="stardate-mini">
+        <span>STARDATE 星历</span>
+        <b>10680.1205</b>
+      </div>
+      <div class="stardate-mini">
+        <span>EARTH TIME 地球时间</span>
+        <b data-clock>--:--:--</b>
+      </div>
+    </div>
+
+    <button class="menu-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navOverlay">
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<div class="nav-overlay" id="navOverlay" aria-hidden="true">
+  <nav class="nav-overlay__list" aria-label="移动端导航">
+    <a href="index.html"><span>01</span>首页</a>
+      <a href="federation.html"><span>02</span>联邦概况</a>
+      <a href="starfleet.html"><span>03</span>星际舰队</a>
+      <a href="ships.html"><span>04</span>星舰图鉴</a>
+      <a href="academy.html"><span>05</span>星际舰队学院</a>
+      <a href="charter.html" class="is-active"><span>06</span>联邦宪章</a>
+      <a href="temporal.html"><span>07</span>时空管理局</a>
+  </nav>
+  <div class="nav-overlay__foot">
+    <span>STARDATE 10680.1205</span>
+    <span>UEgov.world</span>
+  </div>
+</div>
+
+<main id="main">
+<section class="page-hero">
+  <div class="page-hero__bg">
+    <img src="assets/img/gallery-5.jpg" alt="" aria-hidden="true" width="1600" height="1000" style="opacity:.18">
+  </div>
+  <div class="container">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="index.html">首页</a><i>/</i><span>联邦宪章</span></nav>
+    <div class="page-hero__title">
+      <h1>星际联邦宪章</h1>
+      <span class="en">CHARTER OF THE UNITED<br>FEDERATION OF PLANETS</span>
+    </div>
+    <p class="page-hero__lead">2161 年签署于旧金山。它只有十一条，却试图回答一个无限大的问题：不同的文明，如何在不互相消灭的前提下共同生活？</p>
+    <div class="page-hero__meta">
+      <span>签署 <b>2161 年</b></span>
+      <span>条文 <b>11 条</b></span>
+      <span>修订 <b>第 12 版</b></span>
+      <span>保存 <b>联邦档案馆</b></span>
+      <span>密级 <b>公开</b></span>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:clamp(40px,5vw,64px)">
+  <div class="container">
+    <div class="charter-layout">
+      <aside class="charter-toc reveal" aria-label="宪章目录">
+        <h2>目录 / Contents</h2>
+        <a href="#preamble">序言</a>
+        <a href="#article-1">第一条 · 联邦之宗旨</a>
+        <a href="#article-2">第二条 · 成员资格</a>
+        <a href="#article-3">第三条 · 有感知生命的权利</a>
+        <a href="#article-4">第四条 · 联邦议会</a>
+        <a href="#article-5">第五条 · 总统与行政</a>
+        <a href="#article-6">第六条 · 司法</a>
+        <a href="#article-7">第七条 · 星际舰队</a>
+        <a href="#article-8">第八条 · 时空管理局</a>
+        <a href="#article-9">第九条 · 一千零八十一个宇宙</a>
+        <a href="#article-10">第十条 · 对外交往</a>
+        <a href="#article-11">第十一条 · 修宪</a>
+        <a href="#colophon">档案说明</a>
+      </aside>
+
+      <article class="charter-doc reveal">
+        <header class="charter-doc__head">
+          <div class="charter-doc__seal">
+            <img src="assets/img/federation-seal.jpg" alt="星际联邦徽记" width="640" height="640">
+          </div>
+          <div>
+            <span class="kicker">Document UFP-CH-0001</span>
+            <h2 style="font-size:clamp(22px,2.4vw,30px);margin-top:10px">星际联邦宪章</h2>
+            <p class="note" style="margin-top:6px">签署于地球 · 旧金山 · 2161 年</p>
+          </div>
+          <div class="charter-doc__meta">
+            <b>第 12 修订版</b>
+            星历 10680.1205 生效<br>
+            联邦议会 核准备案<br>
+            共 11 条 · 公开文本
+          </div>
+        </header>
+
+        <section class="charter-preamble" id="preamble">
+          我们，星际联邦的诸世界与诸文明，为了结成更完善的联合，树立正义，保障内部安宁，提供共同防务，增进普遍福祉，并为我们自己与后代保全自由的福祉，特此制定并确立这部《星际联邦宪章》。
+          <small>We the Peoples of the United Federation of Planets, in order to form a more perfect Union, establish justice, ensure domestic tranquility, provide for the common defense, promote the general welfare, and secure the blessings of liberty to ourselves and our posterity, do ordain and establish this Charter.</small>
+        </section>
+
+        <section class="charter-article" id="article-1">
+          <span class="charter-article__no">Article 01</span>
+          <h2>第一条 · 联邦之宗旨</h2>
+          <p><b>1.1</b> 联邦以和平的共同追求为最高宗旨，并在科学、文化、人道与社会事务上促进成员之间的合作。</p>
+          <p><b>1.2</b> 联邦不干涉本质上属于任何行星社会内部管辖之事务。</p>
+          <p><b>1.3</b> 联邦建立在全体成员主权平等的基础之上。任何宇宙、任何世界、任何文明，在议会中不因体量、历史或技术程度而被降低人格。</p>
+          <p><b>1.4</b> 联邦不以征服、吞并或同化为目的。任何世界之加入，均须出于其自由意志，并经其自身宪制程序批准。</p>
+        </section>
+
+        <section class="charter-article" id="article-2">
+          <span class="charter-article__no">Article 02</span>
+          <h2>第二条 · 成员资格</h2>
+          <p><b>2.1</b> 凡接受本宪章义务、保障有感知生命之基本权利、并愿承担联邦共同防务之文明，均可申请加入联邦。</p>
+          <p><b>2.2</b> 接纳新成员须经联邦议会三分之二多数同意；涉及新宇宙之首次加入，另须经宇宙事务院完成通道安全评估。</p>
+          <p><b>2.3</b> 议会可依正当程序中止或终止成员资格，但该决定须接受联邦最高法院的合宪性审查。</p>
+          <p><b>2.4</b> 成员有权依宪章程序退出联邦。退出不影响其与联邦已缔结之条约义务。</p>
+        </section>
+
+        <section class="charter-article" id="article-3">
+          <span class="charter-article__no">Article 03</span>
+          <h2>第三条 · 有感知生命的权利</h2>
+          <p><b>3.1</b> 一切有感知之生命，无论其起源、生理形态、文化或存在方式，均享有固有尊严与平等权利。</p>
+          <p><b>3.2</b> 生命权、思想与表达自由、迁徙与联合自由、免受恐惧与压迫之自由，不得被剥夺。</p>
+          <p><b>3.3</b> 禁止基于物种、种姓、基因改造、机械附体或存在形态的歧视。</p>
+          <p><b>3.4</b> 任何实验、改造或研究，须以知情同意与尊严为前提；不得以「进步」为名，将有感知生命降格为手段。</p>
+          <p><b>3.5</b> 上述权利适用于联邦司法管辖范围内的一切生命，包括人工生命、集体意识与尚未被命名的存在形式。</p>
+        </section>
+
+        <section class="charter-article" id="article-4">
+          <span class="charter-article__no">Article 04</span>
+          <h2>第四条 · 联邦议会</h2>
+          <p><b>4.1</b> 联邦议会为联邦最高立法机关，由各成员宇宙依其宪制程序选派之代表组成。</p>
+          <p><b>4.2</b> 议会每年于星历年初召开常会，必要时召开特别会议。会议记录除涉及联邦安全者外，一律公开。</p>
+          <p><b>4.3</b> 战争、条约、预算、成员接纳与宪章修正，须经议会表决。</p>
+          <p><b>4.4</b> 议会设常任理事宇宙十二席，负责在闭会期间处理紧急事务；其决定须于下次常会追认。</p>
+        </section>
+
+        <section class="charter-article" id="article-5">
+          <span class="charter-article__no">Article 05</span>
+          <h2>第五条 · 总统与行政</h2>
+          <p><b>5.1</b> 联邦总统由议会选举产生，任期五年，可连任一次。</p>
+          <p><b>5.2</b> 总统为联邦元首与武装力量最高统帅，代表联邦进行对外交往，并负责执行议会通过的法律。</p>
+          <p><b>5.3</b> 总统须向议会负责。议会可依弹劾程序罢免总统，弹劾案由最高法院首席大法官主持审理。</p>
+          <p><b>5.4</b> 总统府设于地球巴黎。联邦各行政机构不得设于同一城市，以避免权力过度集中。</p>
+        </section>
+
+        <section class="charter-article" id="article-6">
+          <span class="charter-article__no">Article 06</span>
+          <h2>第六条 · 司法</h2>
+          <p><b>6.1</b> 联邦最高法院为宪章之最终解释者，由九名大法官组成，任期终身，非经议会弹劾不得免职。</p>
+          <p><b>6.2</b> 法官独立行使审判权，只对宪章负责，不受总统、议会或舰队指挥体系之干涉。</p>
+          <p><b>6.3</b> 任何联邦机构之行为，包括星际舰队与时空管理局之行动，均须接受司法审查。</p>
+          <p><b>6.4</b> 涉及时间线因果之案件，由最高法院与时空管理局联合组成特别法庭审理；被告有权获得完整的时间线证据副本。</p>
+        </section>
+
+        <section class="charter-article" id="article-7">
+          <span class="charter-article__no">Article 07</span>
+          <h2>第七条 · 星际舰队</h2>
+          <p><b>7.1</b> 星际舰队为联邦之探索与防务力量。其首要使命为和平探索、科学考察与紧急救援。</p>
+          <p><b>7.2</b> 星际舰队不介入成员内部政治。其行动须经联邦议会或总统授权；紧急情况下，舰长可依最高指导原则临机决断，并于事后接受审查。</p>
+          <p><b>7.3</b> 星际舰队军官须宣誓维护本宪章与最高指导原则。</p>
+          <p><b>7.4</b> 最高指导原则：不得干涉尚未具备曲速能力之文明的正常发展；不得向此类文明提供足以改变其文明进程的技术、知识或物质。</p>
+        </section>
+
+        <section class="charter-article" id="article-8">
+          <span class="charter-article__no">Article 08</span>
+          <h2>第八条 · 时空管理局</h2>
+          <p><b>8.1</b> 联邦设时空管理局，隶属联邦议会，独立于星际舰队指挥体系。</p>
+          <p><b>8.2</b> 时空管理局之职责为观测、校准与守护时间线，防止时间线被非法篡改、撕裂或收束失败。</p>
+          <p><b>8.3</b> 时空管理局统辖时空舰队，拥有数十亿艘游弋于时间线中的时空舰船。其具体数量、部署与行动日志，为联邦最高机密。</p>
+          <p><b>8.4</b> 任何时间旅行须经时空管理局许可。违反者依《时间线保护法》追责，最高可判处永久时间锚定。</p>
+          <p><b>8.5</b> 时空管理局不得为联邦之政治、军事或经济目的，改变已观测之历史。此条不因战争、紧急状态或议会决议而中止。</p>
+          <p><b>8.6</b> 时空管理局局长由议会任命，任期十年，可连任。现任局长为星寂。</p>
+        </section>
+
+        <section class="charter-article" id="article-9">
+          <span class="charter-article__no">Article 09</span>
+          <h2>第九条 · 一千零八十一个宇宙</h2>
+          <p><b>9.1</b> 联邦之疆域以宇宙为单位。截至星历 10680.1205，联邦统辖 <b>1,081 个宇宙</b>。</p>
+          <p><b>9.2</b> 各宇宙之法律地位平等。联邦尊重各宇宙之文化差异、物理特性与自治传统。</p>
+          <p><b>9.3</b> 联邦设宇宙事务院，协调跨宇宙之交通、贸易、移民与灾难救援。</p>
+          <p><b>9.4</b> 未经联邦议会授权，任何机构不得开启新宇宙之永久通道；任何通道之运行，须接受时空管理局的时间线影响评估。</p>
+          <p><b>9.5</b> 宇宙编号按加入顺序排列，不构成等级。编号不得被用于区分文明之优劣。</p>
+        </section>
+
+        <section class="charter-article" id="article-10">
+          <span class="charter-article__no">Article 10</span>
+          <h2>第十条 · 对外交往</h2>
+          <p><b>10.1</b> 联邦愿与一切和平之文明与实体建立平等互惠之关系。</p>
+          <p><b>10.2</b> 联邦承认光明神殿对 890 个宇宙之统辖。联邦与光明神殿之交往，以互不干涉、相互尊重为原则；双方不以武力解决教义分歧。</p>
+          <p><b>10.3</b> 联邦与均衡意志「互」之合作，以均衡、对等、可持续为原则。任何联合行动须经双方书面确认。</p>
+          <p><b>10.4</b> 联邦不承认任何以「神意」为名、否定有感知生命基本权利之主张。</p>
+          <p><b>10.5</b> 与未知文明之首次接触，须遵循最高指导原则，并由星际舰队与宇宙事务院共同制定接触方案。</p>
+        </section>
+
+        <section class="charter-article" id="article-11">
+          <span class="charter-article__no">Article 11</span>
+          <h2>第十一条 · 修宪</h2>
+          <p><b>11.1</b> 修宪案须由议会三分之一以上成员或总统提出。</p>
+          <p><b>11.2</b> 修宪案须经议会三分之二多数通过，并经联邦最高法院合宪性审查后生效。</p>
+          <p><b>11.3</b> 涉及第三条基本权利之条款，不得被修宪削减。</p>
+          <p><b>11.4</b> 本宪章之任何修正，均须以联邦全部官方语言及主要成员宇宙之语言公布。</p>
+        </section>
+
+        <div class="signature">
+          <div>
+            <div class="signature__name">星尘</div>
+            <div class="signature__label">第一位签署者 · 联邦创立者 · 2161</div>
+          </div>
+          <div class="signature__date">
+            地球 · 旧金山<br>
+            2161 年 · 联邦元年
+          </div>
+        </div>
+
+        <div class="charter-note" id="colophon">
+          <b>档案说明</b>：本篇序言参考《星际迷航》正史中《联邦宪章》的公开文本；第一条至第七条在《星际舰队技术手册》所载「联邦条款」与剧集设定基础上改写。第八条（时空管理局）、第九条（1,081 个宇宙）、第十条（光明神殿与均衡意志）为本同人设定的扩写，不属官方正史。文中所有机构、人物与星历均为虚构。
+        </div>
+
+        <p class="note" style="margin-top:20px">文本版本 12.4 · 由联邦信息总署档案处校订 · 最近更新：星历 10680.1205</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="quote-panel reveal">
+      <span class="kicker">Read Next</span>
+      <h2 style="font-size:clamp(26px,3.2vw,40px);margin-top:12px">宪章之外，还有舰队</h2>
+      <p style="margin-top:14px;max-width:42em;color:var(--ink-3);font-size:15px">宪章写下原则，星际舰队负责在星海之间实践它。从宪法级到宇宙级，七十九型星舰是这份文件最具体的注脚。</p>
+      <div class="cta__actions" style="margin-top:26px">
+        <a class="btn btn--primary" href="starfleet.html">进入星际舰队
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12h14M12 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn" href="ships.html">浏览星舰图鉴</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="星际联邦 · 首页">
+          <span class="brand-mark" aria-hidden="true"><img src="assets/img/federation-mark.png" alt="" width="34" height="34"></span>
+          <span class="brand-text">
+            <strong>星际联邦</strong>
+            <em>UNITED FEDERATION OF PLANETS</em>
+          </span>
+        </a>
+        <p>跨越一千零八十一个宇宙的文明联合体。以和平、探索与相互尊重为基石，星际联邦与一切愿在星光下共存的世界同行。</p>
+        <p class="note" style="margin-top:12px">首都 · 地球 巴黎｜议会 · 旧金山｜星历 10680.1205 · 公元 10680.12.05</p>
+      </div>
+      <div class="footer-col">
+        <h3>联邦机构</h3>
+        <a href="starfleet.html">星际舰队</a>
+        <a href="academy.html">星际舰队学院</a>
+        <a href="temporal.html">时空管理局</a>
+        <a href="federation.html#governance">联邦议会</a>
+        <a href="federation.html#governance">联邦最高法院</a>
+      </div>
+      <div class="footer-col">
+        <h3>档案与文献</h3>
+        <a href="charter.html">星际联邦宪章</a>
+        <a href="ships.html">星舰图鉴</a>
+        <a href="warp.html">曲速推进系统</a>
+        <a href="federation.html#multiverse">一千零八十一个宇宙</a>
+        <a href="federation.html#allies">合作势力</a>
+      </div>
+      <div class="footer-col">
+        <h3>联络</h3>
+        <a href="federation.html#contact">联邦信息总署</a>
+        <a href="academy.html">星际舰队学院招生</a>
+        <a href="temporal.html#report">时间线异常举报</a>
+        <a href="index.html#archive">影像档案</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-word" aria-hidden="true">UNITED FEDERATION OF PLANETS</div>
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 星历 10680 · 星际联邦信息总署 · 本网站为《星际迷航》同人设定项目，非官方站点。</span>
+      <span>STAR TREK 及相关设定版权归 Paramount / CBS 所有 · <a href="charter.html#colophon">档案说明</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="返回顶部">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

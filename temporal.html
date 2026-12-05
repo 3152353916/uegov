@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>时空管理局 · Federation Temporal Directorate</title>
+<meta name="description" content="星际联邦时空管理局：观测、校准与守护时间线，统辖数十亿艘时空舰船。">
+<meta name="theme-color" content="#04070e">
+<meta property="og:title" content="时空管理局 · Federation Temporal Directorate">
+<meta property="og:description" content="星际联邦时空管理局：观测、校准与守护时间线，统辖数十亿艘时空舰船。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/federation-flag-1200.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/img/federation-mark-256.png">
+<script>document.documentElement.classList.add("js");</script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-temporal">
+<a class="skip-link" href="#main">跳至主要内容</a>
+<canvas class="starfield" id="starfield" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="lcars-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="星际联邦 · 首页">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/img/federation-mark.png" alt="" width="34" height="34"></span>
+      <span class="brand-text">
+        <strong>星际联邦</strong>
+        <em>UNITED FEDERATION OF PLANETS</em>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="federation.html">联邦概况</a>
+      <a href="starfleet.html">星际舰队</a>
+      <a href="ships.html">星舰图鉴</a>
+      <a href="academy.html">星际舰队学院</a>
+      <a href="charter.html">联邦宪章</a>
+      <a href="temporal.html" class="is-active">时空管理局</a>
+    </nav>
+
+    <div class="header-meta">
+      <div class="stardate-mini">
+        <span>STARDATE 星历</span>
+        <b>10680.1205</b>
+      </div>
+      <div class="stardate-mini">
+        <span>EARTH TIME 地球时间</span>
+        <b data-clock>--:--:--</b>
+      </div>
+    </div>
+
+    <button class="menu-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navOverlay">
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<div class="nav-overlay" id="navOverlay" aria-hidden="true">
+  <nav class="nav-overlay__list" aria-label="移动端导航">
+    <a href="index.html"><span>01</span>首页</a>
+      <a href="federation.html"><span>02</span>联邦概况</a>
+      <a href="starfleet.html"><span>03</span>星际舰队</a>
+      <a href="ships.html"><span>04</span>星舰图鉴</a>
+      <a href="academy.html"><span>05</span>星际舰队学院</a>
+      <a href="charter.html"><span>06</span>联邦宪章</a>
+      <a href="temporal.html" class="is-active"><span>07</span>时空管理局</a>
+  </nav>
+  <div class="nav-overlay__foot">
+    <span>STARDATE 10680.1205</span>
+    <span>UEgov.world</span>
+  </div>
+</div>
+
+<main id="main">
+<section class="page-hero">
+  <div class="page-hero__bg">
+    <img src="assets/img/gallery-4.jpg" alt="" aria-hidden="true" width="1600" height="1000">
+  </div>
+  <div class="container">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="index.html">首页</a><i>/</i><span>时空管理局</span></nav>
+    <div class="page-hero__title">
+      <h1>时空管理局</h1>
+      <span class="en">FEDERATION TEMPORAL DIRECTORATE<br>GUARDIANS OF THE TIMELINE</span>
+    </div>
+    <p class="page-hero__lead">它不在任何一个宇宙里，它在所有宇宙之间。数十亿艘时空舰船沿着时间线巡航，只为确保一件事：明天仍然会到来。</p>
+    <div class="page-hero__meta">
+      <span>成立 <b>星历 7200</b></span>
+      <span>隶属 <b>联邦议会</b></span>
+      <span>局长 <b>星寂</b></span>
+      <span>时空舰船 <b>数十亿</b></span>
+      <span>时间线稳定度 <b>99.98%</b></span>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="bureau">
+  <div class="container">
+    <div class="split">
+      <div class="split__copy reveal">
+        <span class="sec-head__index">01 / The Directorate</span>
+        <h2 style="font-size:clamp(28px,3.4vw,44px);line-height:1.3;margin-top:12px">不预测未来，<br><em style="color:var(--blue-3)">也不改写过去</em></h2>
+        <p>时空管理局不预测未来，也不改写过去。它只做一件事：让时间线保持它该有的样子。</p>
+        <p>管理局拥有数十亿艘时空舰船。它们不在任何一个固定的宇宙中，而是沿着时间线本身巡航。每一艘船都是一枚移动的锚，把「已经发生」固定在它该在的位置上。</p>
+        <p>局长的公开露面次数，自联邦成立以来：零。议会每年收到的《时间线年报》，只有一页，签名永远相同。</p>
+        <div class="person__meta" style="margin-top:24px">
+          <span>观测</span><span>校准</span><span>收束</span><span>永不干涉</span>
+        </div>
+      </div>
+      <div class="reveal" data-delay="1">
+        <div class="quote-panel" style="padding:clamp(26px,3.4vw,44px);text-align:center">
+          <div class="gauge">
+            <div class="gauge__ring"></div>
+            <div class="gauge__core">
+              <div>
+                <b>99.98%</b>
+                <span>Temporal Stability</span>
+              </div>
+            </div>
+          </div>
+          <p class="note" style="margin-top:24px">时间线稳定度 · 星历 10680.1205<br>数据来源：时空管理局 · 观测司</p>
+          <div class="badge-row" style="justify-content:center;margin-top:18px">
+            <span class="tag tag--cyan">正常</span>
+            <span class="tag">无重大扰动</span>
+          </div>
+        </div>
+        <figure style="margin-top:18px">
+          <div class="figure__frame">
+            <img src="assets/img/gallery-4.jpg" alt="时间线裂隙与收束光带" loading="lazy" width="1600" height="1000">
+          </div>
+          <figcaption><span>收束行动 · 第 47 号裂隙</span><b>影像档案 004</b></figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="section-line"></div></div>
+
+<section class="section" id="rules">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div>
+        <span class="sec-head__index">02 / Three Laws</span>
+        <h2>三条铁律</h2>
+      </div>
+      <p class="sec-head__lead">《时间线保护法》共有 4,000 余条实施细则，但所有时空舰船长的入职第一课，只要求记住三条。</p>
+    </div>
+    <ol class="rule-list reveal">
+      <li>
+        <div>
+          <h3>不改变已观测的历史</h3>
+          <p>观测即责任。任何已进入联邦档案的历史事件，不得因政治、军事或情感理由被修改。这条规则没有例外条款。</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>最小干预</h3>
+          <p>当时间线出现扰动，优先选择影响最小的修正方案。宁可多花一千年，也不多改一个人。</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>因果补偿</h3>
+          <p>每一次干预都必须在因果层面完成补偿，确保被影响的生命不会「从未存在」。补偿失败的行动，视为失败行动。</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="fleet">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div>
+        <span class="sec-head__index">03 / Temporal Fleet</span>
+        <h2>游弋于时间线之间</h2>
+      </div>
+      <p class="sec-head__lead">时空舰队不编入星际舰队序列。它的船不驻泊在任何一个港口，而是驻泊在「时刻」里。</p>
+    </div>
+    <div class="mission-grid">
+      <article class="mission reveal">
+        <span class="kicker">Temporal Ship · 01</span>
+        <h3 style="margin-top:12px">锚点级 · 时间锚定舰</h3>
+        <p>部署于关键历史节点，维持时间线局部稳定。舰体本身即为一座时间锚，可在同一时刻停留数千年而不产生因果漂移。联邦所有已知的「历史不可动摇点」，均由锚点级守护。</p>
+        <div class="badge-row" style="margin-top:18px"><span class="tag">驻泊时刻</span><span class="tag">不可移动</span></div>
+      </article>
+      <article class="mission reveal" data-delay="1">
+        <span class="kicker">Temporal Ship · 02</span>
+        <h3 style="margin-top:12px">观测级 · 隐迹观测舰</h3>
+        <p>不干预，只记录。舰上乘员须接受「永不介入」誓言，其观测数据直接进入管理局档案，不经过任何中间机构。已知宇宙中数量最多的时空舰型。</p>
+        <div class="badge-row" style="margin-top:18px"><span class="tag">隐迹</span><span class="tag">只读</span></div>
+      </article>
+      <article class="mission reveal" data-delay="2">
+        <span class="kicker">Temporal Ship · 03</span>
+        <h3 style="margin-top:12px">收束级 · 因果修复舰</h3>
+        <p>携带时间线收束装置，用于处理已经发生的断裂。收束行动不可逆，因此每一次出动都须经局长本人签署。联邦现役收束级数量，从未公开。</p>
+        <div class="badge-row" style="margin-top:18px"><span class="tag">收束</span><span class="tag">不可逆</span></div>
+      </article>
+    </div>
+    <p class="note reveal" style="margin-top:22px">以上舰型为本同人设定。正史中与时空管理局职能相近的机构为星际联邦时间调查部（Department of Temporal Investigations, DTI）。</p>
+  </div>
+</section>
+
+<section class="section section--tight" id="report">
+  <div class="container">
+    <div class="quote-panel reveal">
+      <div class="split" style="align-items:center;gap:40px">
+        <div>
+          <span class="kicker">Report an Anomaly</span>
+          <h2 style="font-size:clamp(26px,3.2vw,40px);margin-top:12px">发现时间线异常？</h2>
+          <p style="margin-top:14px;color:var(--ink-3);font-size:15px;max-width:40em">如果你看到本不该存在的事物、反复出现的同一时刻，或一段「被所有人忘记」的历史——请立即记录，不要触碰。</p>
+          <div class="data-list" style="margin-top:22px;max-width:520px">
+            <div><dt>第一步</dt><dd>记录坐标与星历</dd></div>
+            <div><dt>第二步</dt><dd>不要触碰异常，不要拍摄</dd></div>
+            <div><dt>第三步</dt><dd>联系管理局 · temporal@uegov.world</dd></div>
+          </div>
+          <p class="note" style="margin-top:16px">任何未经许可的时间跃迁，都将被追溯至其发生之前。</p>
+        </div>
+        <div style="justify-self:center">
+          <div class="gauge" style="width:min(240px,70vw)">
+            <div class="gauge__ring"></div>
+            <div class="gauge__core">
+              <div><b style="font-size:clamp(28px,4vw,40px)">24/7</b><span>Monitoring</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="星际联邦 · 首页">
+          <span class="brand-mark" aria-hidden="true"><img src="assets/img/federation-mark.png" alt="" width="34" height="34"></span>
+          <span class="brand-text">
+            <strong>星际联邦</strong>
+            <em>UNITED FEDERATION OF PLANETS</em>
+          </span>
+        </a>
+        <p>跨越一千零八十一个宇宙的文明联合体。以和平、探索与相互尊重为基石，星际联邦与一切愿在星光下共存的世界同行。</p>
+        <p class="note" style="margin-top:12px">首都 · 地球 巴黎｜议会 · 旧金山｜星历 10680.1205 · 公元 10680.12.05</p>
+      </div>
+      <div class="footer-col">
+        <h3>联邦机构</h3>
+        <a href="starfleet.html">星际舰队</a>
+        <a href="academy.html">星际舰队学院</a>
+        <a href="temporal.html">时空管理局</a>
+        <a href="federation.html#governance">联邦议会</a>
+        <a href="federation.html#governance">联邦最高法院</a>
+      </div>
+      <div class="footer-col">
+        <h3>档案与文献</h3>
+        <a href="charter.html">星际联邦宪章</a>
+        <a href="ships.html">星舰图鉴</a>
+        <a href="warp.html">曲速推进系统</a>
+        <a href="federation.html#multiverse">一千零八十一个宇宙</a>
+        <a href="federation.html#allies">合作势力</a>
+      </div>
+      <div class="footer-col">
+        <h3>联络</h3>
+        <a href="federation.html#contact">联邦信息总署</a>
+        <a href="academy.html">星际舰队学院招生</a>
+        <a href="temporal.html#report">时间线异常举报</a>
+        <a href="index.html#archive">影像档案</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-word" aria-hidden="true">UNITED FEDERATION OF PLANETS</div>
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 星历 10680 · 星际联邦信息总署 · 本网站为《星际迷航》同人设定项目，非官方站点。</span>
+      <span>STAR TREK 及相关设定版权归 Paramount / CBS 所有 · <a href="charter.html#colophon">档案说明</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="返回顶部">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

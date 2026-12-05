@@ -1,0 +1,2780 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星舰图鉴 · 星际舰队</title>
+<meta name="description" content="星际舰队七十九型星舰完整档案：宪法级、银河级、元首级、奥德赛级……">
+<meta name="theme-color" content="#04070e">
+<meta property="og:title" content="星舰图鉴 · 星际舰队">
+<meta property="og:description" content="星际舰队七十九型星舰完整档案：宪法级、银河级、元首级、奥德赛级……">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/federation-flag-1200.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/img/federation-mark-256.png">
+<script>document.documentElement.classList.add("js");</script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-ships">
+<a class="skip-link" href="#main">跳至主要内容</a>
+<canvas class="starfield" id="starfield" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="lcars-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="星际联邦 · 首页">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/img/federation-mark.png" alt="" width="34" height="34"></span>
+      <span class="brand-text">
+        <strong>星际联邦</strong>
+        <em>UNITED FEDERATION OF PLANETS</em>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="federation.html">联邦概况</a>
+      <a href="starfleet.html">星际舰队</a>
+      <a href="ships.html" class="is-active">星舰图鉴</a>
+      <a href="academy.html">星际舰队学院</a>
+      <a href="charter.html">联邦宪章</a>
+      <a href="temporal.html">时空管理局</a>
+    </nav>
+
+    <div class="header-meta">
+      <div class="stardate-mini">
+        <span>STARDATE 星历</span>
+        <b>10680.1205</b>
+      </div>
+      <div class="stardate-mini">
+        <span>EARTH TIME 地球时间</span>
+        <b data-clock>--:--:--</b>
+      </div>
+    </div>
+
+    <button class="menu-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navOverlay">
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<div class="nav-overlay" id="navOverlay" aria-hidden="true">
+  <nav class="nav-overlay__list" aria-label="移动端导航">
+    <a href="index.html"><span>01</span>首页</a>
+      <a href="federation.html"><span>02</span>联邦概况</a>
+      <a href="starfleet.html"><span>03</span>星际舰队</a>
+      <a href="ships.html" class="is-active"><span>04</span>星舰图鉴</a>
+      <a href="academy.html"><span>05</span>星际舰队学院</a>
+      <a href="charter.html"><span>06</span>联邦宪章</a>
+      <a href="temporal.html"><span>07</span>时空管理局</a>
+  </nav>
+  <div class="nav-overlay__foot">
+    <span>STARDATE 10680.1205</span>
+    <span>UEgov.world</span>
+  </div>
+</div>
+
+<main id="main">
+<section class="page-hero">
+  <div class="page-hero__bg">
+    <img src="assets/img/carousel-fleet.jpg" alt="" aria-hidden="true" width="1600" height="900">
+  </div>
+  <div class="container">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="index.html">首页</a><i>/</i><a href="starfleet.html">星际舰队</a><i>/</i><span>星舰图鉴</span></nav>
+    <div class="page-hero__title">
+      <h1>星舰图鉴</h1>
+      <span class="en">STARFLEET SHIP REGISTRY<br>79 CLASSES · 5 CENTURIES</span>
+    </div>
+    <p class="page-hero__lead">从宪法级到宇宙级，七十九型星舰构成联邦跨越五个世纪的造舰谱系。它们不是武器清单，而是七十九种回答同一个问题的方式：我们要如何走得更远，又不变成自己曾经反对的东西？</p>
+    <div class="page-hero__meta">
+      <span>在册舰级 <b>79</b></span>
+      <span>档案来源 <b>正史 / STO / 32 世纪 / 开尔文 / 扩展</b></span>
+      <span>资料总量 <b>79 型 · 79 图</b></span>
+      <span>更新星历 <b>10680.1205</b></span>
+    </div>
+  </div>
+</section>
+
+<div class="filter-bar" data-filter-bar>
+  <div class="container filter-bar__inner">
+    <label class="search-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <input type="search" id="shipSearch" placeholder="搜索舰级：中文名 / 英文名 / 任务类型" autocomplete="off" data-ship-search aria-label="搜索舰级">
+    </label>
+    <button class="chip" type="button" data-ship-reset>清除</button>
+    <span class="filter-count"><b data-filter-count>79</b> / 79 型</span>
+  </div>
+</div>
+
+<section class="section section--tight" style="padding-top:clamp(20px,3vw,36px)">
+  <div class="container">
+    <div class="ship-grid ship-grid--registry">
+      <article class="ship-card ship-card--compact reveal" id="constitution" data-ship-card data-search="宪法级 constitution 重型巡洋舰 正史" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/constitution.svg" alt="宪法级（Constitution）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-001</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>宪法级</b><span>Constitution</span></div>
+        <div class="ship-card__role">重型巡洋舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NCC-1700</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-constitution" aria-label="查看宪法级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="miranda" data-ship-card data-search="米兰达级 miranda 轻型巡洋舰 正史" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/miranda.svg" alt="米兰达级（Miranda）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-002</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>米兰达级</b><span>Miranda</span></div>
+        <div class="ship-card__role">轻型巡洋舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NCC-1864</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-miranda" aria-label="查看米兰达级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="saber" data-ship-card data-search="军刀级 saber 护卫舰 正史" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/saber.svg" alt="军刀级（Saber）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-003</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>军刀级</b><span>Saber</span></div>
+        <div class="ship-card__role">护卫舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-saber" aria-label="查看军刀级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="oberth" data-ship-card data-search="奥伯特级 oberth 科学舰 正史" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/oberth.svg" alt="奥伯特级（Oberth）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-004</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>奥伯特级</b><span>Oberth</span></div>
+        <div class="ship-card__role">科学舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NCC-638</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-oberth" aria-label="查看奥伯特级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="cheyenne" data-ship-card data-search="夏延级 cheyenne 轻型巡洋舰 正史" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/cheyenne.svg" alt="夏延级（Cheyenne）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-005</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>夏延级</b><span>Cheyenne</span></div>
+        <div class="ship-card__role">轻型巡洋舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-cheyenne" aria-label="查看夏延级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="akira" data-ship-card data-search="明级 akira 打击巡洋舰 正史" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/akira.svg" alt="明级（Akira）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-006</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>明级</b><span>Akira</span></div>
+        <div class="ship-card__role">打击巡洋舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NX-62497</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-akira" aria-label="查看明级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="olympic" data-ship-card data-search="奥林匹克级 olympic 医疗舰 正史" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/olympic.svg" alt="奥林匹克级（Olympic）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-007</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>奥林匹克级</b><span>Olympic</span></div>
+        <div class="ship-card__role">医疗舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-olympic" aria-label="查看奥林匹克级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="nova" data-ship-card data-search="新星级 nova 科学舰 正史" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/nova.svg" alt="新星级（Nova）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-008</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>新星级</b><span>Nova</span></div>
+        <div class="ship-card__role">科学舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NCC-73515</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-nova" aria-label="查看新星级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="nebula" data-ship-card data-search="星云级 nebula 科学巡洋舰 正史" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/nebula.svg" alt="星云级（Nebula）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-009</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>星云级</b><span>Nebula</span></div>
+        <div class="ship-card__role">科学巡洋舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NCC-60147</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-nebula" aria-label="查看星云级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="excelsior" data-ship-card data-search="精进级 excelsior 战列巡洋舰 正史" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/excelsior.svg" alt="精进级（Excelsior）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-010</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>精进级</b><span>Excelsior</span></div>
+        <div class="ship-card__role">战列巡洋舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NX-2000</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-excelsior" aria-label="查看精进级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="ambassador" data-ship-card data-search="大使级 ambassador 重型巡洋舰 正史" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/ambassador.svg" alt="大使级（Ambassador）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-011</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>大使级</b><span>Ambassador</span></div>
+        <div class="ship-card__role">重型巡洋舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NX-10521</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-ambassador" aria-label="查看大使级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="galaxy" data-ship-card data-search="银河级 galaxy 探索巡洋舰 正史" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/galaxy.svg" alt="银河级（Galaxy）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-012</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>银河级</b><span>Galaxy</span></div>
+        <div class="ship-card__role">探索巡洋舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NCC-70637</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-galaxy" aria-label="查看银河级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="defiant" data-ship-card data-search="无畏级 defiant 战术护卫舰 正史" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/defiant.svg" alt="无畏级（Defiant）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-013</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>无畏级</b><span>Defiant</span></div>
+        <div class="ship-card__role">战术护卫舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NX-74205</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-defiant" aria-label="查看无畏级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="intrepid" data-ship-card data-search="探险者级 intrepid 远程探索舰 正史" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/intrepid.svg" alt="探险者级（Intrepid）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-014</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>探险者级</b><span>Intrepid</span></div>
+        <div class="ship-card__role">远程探索舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NCC-74600</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-intrepid" aria-label="查看探险者级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="prometheus" data-ship-card data-search="普罗米修斯级 prometheus 战列巡洋舰 正史" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/prometheus.svg" alt="普罗米修斯级（Prometheus）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-015</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>普罗米修斯级</b><span>Prometheus</span></div>
+        <div class="ship-card__role">战列巡洋舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NX-59650</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-prometheus" aria-label="查看普罗米修斯级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="sovereign" data-ship-card data-search="元首级 sovereign 旗舰战列舰 正史" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/sovereign.svg" alt="元首级（Sovereign）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-016</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>元首级</b><span>Sovereign</span></div>
+        <div class="ship-card__role">旗舰战列舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NX-73811</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-sovereign" aria-label="查看元首级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="luna" data-ship-card data-search="月神级 luna 科学巡洋舰 正史" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/luna.svg" alt="月神级（Luna）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-017</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>月神级</b><span>Luna</span></div>
+        <div class="ship-card__role">科学巡洋舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-luna" aria-label="查看月神级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="vesta" data-ship-card data-search="维斯塔级 vesta 探索巡洋舰 扩展" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/vesta.svg" alt="维斯塔级（Vesta）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-018</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>维斯塔级</b><span>Vesta</span></div>
+        <div class="ship-card__role">探索巡洋舰</div>
+        <div class="ship-card__spec"><span>扩展</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-vesta" aria-label="查看维斯塔级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="odyssey" data-ship-card data-search="奥德赛级 odyssey 旗舰探索舰 sto" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/odyssey.svg" alt="奥德赛级（Odyssey）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-019</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>奥德赛级</b><span>Odyssey</span></div>
+        <div class="ship-card__role">旗舰探索舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>NCC-1701-F</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-odyssey" aria-label="查看奥德赛级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="chimera" data-ship-card data-search="奇美拉级 chimera 战术护卫舰 sto" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/chimera.svg" alt="奇美拉级（Chimera）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-020</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>奇美拉级</b><span>Chimera</span></div>
+        <div class="ship-card__role">战术护卫舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-chimera" aria-label="查看奇美拉级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="avenger" data-ship-card data-search="复仇者级 avenger 战斗巡洋舰 sto" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/avenger.svg" alt="复仇者级（Avenger）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-021</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>复仇者级</b><span>Avenger</span></div>
+        <div class="ship-card__role">战斗巡洋舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-avenger" aria-label="查看复仇者级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="ranger" data-ship-card data-search="游骑兵级 ranger 轻型巡洋舰 sto" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/ranger.svg" alt="游骑兵级（Ranger）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-022</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>游骑兵级</b><span>Ranger</span></div>
+        <div class="ship-card__role">轻型巡洋舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-ranger" aria-label="查看游骑兵级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="gagarin" data-ship-card data-search="加加林级 gagarin 重型巡洋舰 sto" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/gagarin.svg" alt="加加林级（Gagarin）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-023</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>加加林级</b><span>Gagarin</span></div>
+        <div class="ship-card__role">重型巡洋舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-gagarin" aria-label="查看加加林级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="eclipse" data-ship-card data-search="日蚀级 eclipse 战斗巡洋舰 sto" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/eclipse.svg" alt="日蚀级（Eclipse）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-024</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>日蚀级</b><span>Eclipse</span></div>
+        <div class="ship-card__role">战斗巡洋舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-eclipse" aria-label="查看日蚀级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="arbiter" data-ship-card data-search="仲裁者级 arbiter 战列巡洋舰 sto" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/arbiter.svg" alt="仲裁者级（Arbiter）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-025</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>仲裁者级</b><span>Arbiter</span></div>
+        <div class="ship-card__role">战列巡洋舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-arbiter" aria-label="查看仲裁者级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="europa" data-ship-card data-search="欧罗巴级 europa 重型巡洋舰 sto" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/europa.svg" alt="欧罗巴级（Europa）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-026</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>欧罗巴级</b><span>Europa</span></div>
+        <div class="ship-card__role">重型巡洋舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-europa" aria-label="查看欧罗巴级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="jupiter" data-ship-card data-search="木星级 jupiter 航母 sto" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/jupiter.svg" alt="木星级（Jupiter）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-027</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>木星级</b><span>Jupiter</span></div>
+        <div class="ship-card__role">航母</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-jupiter" aria-label="查看木星级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="walker" data-ship-card data-search="沃克级 walker 科学舰 sto" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/walker.svg" alt="沃克级（Walker）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-028</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>沃克级</b><span>Walker</span></div>
+        <div class="ship-card__role">科学舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-walker" aria-label="查看沃克级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="andromeda" data-ship-card data-search="仙女座级 andromeda 探索巡洋舰 sto" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/andromeda.svg" alt="仙女座级（Andromeda）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-029</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>仙女座级</b><span>Andromeda</span></div>
+        <div class="ship-card__role">探索巡洋舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-andromeda" aria-label="查看仙女座级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="narendra" data-ship-card data-search="纳伦德拉级 narendra 重型巡洋舰 sto" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/narendra.svg" alt="纳伦德拉级（Narendra）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-030</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>纳伦德拉级</b><span>Narendra</span></div>
+        <div class="ship-card__role">重型巡洋舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-narendra" aria-label="查看纳伦德拉级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="klein" data-ship-card data-search="克莱因级 klein 科学舰 sto" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/klein.svg" alt="克莱因级（Klein）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-031</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>克莱因级</b><span>Klein</span></div>
+        <div class="ship-card__role">科学舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-klein" aria-label="查看克莱因级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="lafayette" data-ship-card data-search="拉法叶级 lafayette 轻型巡洋舰 sto" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/lafayette.svg" alt="拉法叶级（Lafayette）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-032</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>拉法叶级</b><span>Lafayette</span></div>
+        <div class="ship-card__role">轻型巡洋舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-lafayette" aria-label="查看拉法叶级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="einstein" data-ship-card data-search="爱因斯坦级 einstein 科学舰 sto" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/einstein.svg" alt="爱因斯坦级（Einstein）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-033</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>爱因斯坦级</b><span>Einstein</span></div>
+        <div class="ship-card__role">科学舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-einstein" aria-label="查看爱因斯坦级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="edison" data-ship-card data-search="爱迪生级 edison 重型巡洋舰 sto" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/edison.svg" alt="爱迪生级（Edison）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-034</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>爱迪生级</b><span>Edison</span></div>
+        <div class="ship-card__role">重型巡洋舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-edison" aria-label="查看爱迪生级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="freedom" data-ship-card data-search="自由级 freedom 护卫舰 sto" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/freedom.svg" alt="自由级（Freedom）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-035</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>自由级</b><span>Freedom</span></div>
+        <div class="ship-card__role">护卫舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-freedom" aria-label="查看自由级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="hestia" data-ship-card data-search="赫斯提亚级 hestia 护卫舰 sto" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/hestia.svg" alt="赫斯提亚级（Hestia）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-036</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>赫斯提亚级</b><span>Hestia</span></div>
+        <div class="ship-card__role">护卫舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-hestia" aria-label="查看赫斯提亚级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="hermes" data-ship-card data-search="赫尔墨斯级 hermes 侦察舰 sto" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/hermes.svg" alt="赫尔墨斯级（Hermes）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-037</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>赫尔墨斯级</b><span>Hermes</span></div>
+        <div class="ship-card__role">侦察舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-hermes" aria-label="查看赫尔墨斯级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="hephaestus" data-ship-card data-search="赫菲斯托斯级 hephaestus 工程支援舰 sto" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/hephaestus.svg" alt="赫菲斯托斯级（Hephaestus）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-038</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>赫菲斯托斯级</b><span>Hephaestus</span></div>
+        <div class="ship-card__role">工程支援舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-hephaestus" aria-label="查看赫菲斯托斯级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="solanae" data-ship-card data-search="索拉内级 solanae 科学舰 sto" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/solanae.svg" alt="索拉内级（Solanae）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-039</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>索拉内级</b><span>Solanae</span></div>
+        <div class="ship-card__role">科学舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-solanae" aria-label="查看索拉内级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="montgomery" data-ship-card data-search="蒙哥马利级 montgomery 轻型巡洋舰 sto" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/montgomery.svg" alt="蒙哥马利级（Montgomery）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-040</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>蒙哥马利级</b><span>Montgomery</span></div>
+        <div class="ship-card__role">轻型巡洋舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-montgomery" aria-label="查看蒙哥马利级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="omega" data-ship-card data-search="欧米伽级 omega 战列舰 sto" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/omega.svg" alt="欧米伽级（Omega）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-041</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>欧米伽级</b><span>Omega</span></div>
+        <div class="ship-card__role">战列舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-omega" aria-label="查看欧米伽级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="helios" data-ship-card data-search="赫利俄斯级 helios 航母 sto" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/helios.svg" alt="赫利俄斯级（Helios）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-042</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>赫利俄斯级</b><span>Helios</span></div>
+        <div class="ship-card__role">航母</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-helios" aria-label="查看赫利俄斯级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="cardenas" data-ship-card data-search="卡德纳斯级 cardenas 重型巡洋舰 sto" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/cardenas.svg" alt="卡德纳斯级（Cardenas）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-043</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>卡德纳斯级</b><span>Cardenas</span></div>
+        <div class="ship-card__role">重型巡洋舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-cardenas" aria-label="查看卡德纳斯级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="atlas" data-ship-card data-search="阿特拉斯级 atlas 战列舰 sto" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/atlas.svg" alt="阿特拉斯级（Atlas）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-044</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>阿特拉斯级</b><span>Atlas</span></div>
+        <div class="ship-card__role">战列舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-atlas" aria-label="查看阿特拉斯级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="blizzard" data-ship-card data-search="暴风雪级 blizzard 航母 sto" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/blizzard.svg" alt="暴风雪级（Blizzard）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-045</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>暴风雪级</b><span>Blizzard</span></div>
+        <div class="ship-card__role">航母</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-blizzard" aria-label="查看暴风雪级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="yamato" data-ship-card data-search="大和级 yamato 战列舰 sto" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/yamato.svg" alt="大和级（Yamato）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-046</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>大和级</b><span>Yamato</span></div>
+        <div class="ship-card__role">战列舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-yamato" aria-label="查看大和级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="verity" data-ship-card data-search="真理级 verity 战列舰 sto" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/verity.svg" alt="真理级（Verity）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-047</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>真理级</b><span>Verity</span></div>
+        <div class="ship-card__role">战列舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-verity" aria-label="查看真理级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="palatine" data-ship-card data-search="帕拉蒂尼级 palatine 战列舰 sto" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/palatine.svg" alt="帕拉蒂尼级（Palatine）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-048</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>帕拉蒂尼级</b><span>Palatine</span></div>
+        <div class="ship-card__role">战列舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-palatine" aria-label="查看帕拉蒂尼级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="esquiline" data-ship-card data-search="埃斯奎利诺级 esquiline 战列舰 sto" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/esquiline.svg" alt="埃斯奎利诺级（Esquiline）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-049</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>埃斯奎利诺级</b><span>Esquiline</span></div>
+        <div class="ship-card__role">战列舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-esquiline" aria-label="查看埃斯奎利诺级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="brigid" data-ship-card data-search="布里吉德级 brigid 轻型巡洋舰 sto" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/brigid.svg" alt="布里吉德级（Brigid）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-050</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>布里吉德级</b><span>Brigid</span></div>
+        <div class="ship-card__role">轻型巡洋舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-brigid" aria-label="查看布里吉德级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="crossfield" data-ship-card data-search="克罗斯菲尔德级 crossfield 科学实验舰 正史" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/crossfield.svg" alt="克罗斯菲尔德级（Crossfield）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-051</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>克罗斯菲尔德级</b><span>Crossfield</span></div>
+        <div class="ship-card__role">科学实验舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NCC-1031</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-crossfield" aria-label="查看克罗斯菲尔德级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="merian" data-ship-card data-search="梅里安级 merian 科学舰 sto" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/merian.svg" alt="梅里安级（Merian）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-052</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>梅里安级</b><span>Merian</span></div>
+        <div class="ship-card__role">科学舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-merian" aria-label="查看梅里安级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="inquiry" data-ship-card data-search="问询级 inquiry 战列巡洋舰 sto" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/inquiry.svg" alt="问询级（Inquiry）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-053</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>问询级</b><span>Inquiry</span></div>
+        <div class="ship-card__role">战列巡洋舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-inquiry" aria-label="查看问询级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="sagan" data-ship-card data-search="萨根级 sagan 探索巡洋舰 sto" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/sagan.svg" alt="萨根级（Sagan）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-054</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>萨根级</b><span>Sagan</span></div>
+        <div class="ship-card__role">探索巡洋舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-sagan" aria-label="查看萨根级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="duderstadt" data-ship-card data-search="杜德施塔特级 duderstadt 科学舰 sto" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/duderstadt.svg" alt="杜德施塔特级（Duderstadt）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-055</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>杜德施塔特级</b><span>Duderstadt</span></div>
+        <div class="ship-card__role">科学舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-duderstadt" aria-label="查看杜德施塔特级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="echelon" data-ship-card data-search="梯队级 echelon 战列舰 sto" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/echelon.svg" alt="梯队级（Echelon）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-056</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>梯队级</b><span>Echelon</span></div>
+        <div class="ship-card__role">战列舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-echelon" aria-label="查看梯队级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="okinawa" data-ship-card data-search="冲绳级 okinawa 科学舰 sto" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/okinawa.svg" alt="冲绳级（Okinawa）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-057</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>冲绳级</b><span>Okinawa</span></div>
+        <div class="ship-card__role">科学舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-okinawa" aria-label="查看冲绳级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="proxima" data-ship-card data-search="比邻星级 proxima 护卫舰 sto" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/proxima.svg" alt="比邻星级（Proxima）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-058</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>比邻星级</b><span>Proxima</span></div>
+        <div class="ship-card__role">护卫舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-proxima" aria-label="查看比邻星级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="pollux" data-ship-card data-search="北河三级 pollux 运输舰 sto" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/pollux.svg" alt="北河三级（Pollux）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-059</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>北河三级</b><span>Pollux</span></div>
+        <div class="ship-card__role">运输舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-pollux" aria-label="查看北河三级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="alameda" data-ship-card data-search="阿拉米达级 alameda 支援舰 sto" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/alameda.svg" alt="阿拉米达级（Alameda）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-060</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>阿拉米达级</b><span>Alameda</span></div>
+        <div class="ship-card__role">支援舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-alameda" aria-label="查看阿拉米达级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="warden" data-ship-card data-search="典狱长级 warden 战列舰 sto" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/warden.svg" alt="典狱长级（Warden）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-061</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>典狱长级</b><span>Warden</span></div>
+        <div class="ship-card__role">战列舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-warden" aria-label="查看典狱长级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="newton" data-ship-card data-search="牛顿级 newton 轻型巡洋舰 开尔文" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/newton.svg" alt="牛顿级（Newton）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-062</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>牛顿级</b><span>Newton</span></div>
+        <div class="ship-card__role">轻型巡洋舰</div>
+        <div class="ship-card__spec"><span>开尔文</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-newton" aria-label="查看牛顿级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="kelvin" data-ship-card data-search="开尔文级 kelvin 重型巡洋舰 开尔文" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/kelvin.svg" alt="开尔文级（Kelvin）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-063</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>开尔文级</b><span>Kelvin</span></div>
+        <div class="ship-card__role">重型巡洋舰</div>
+        <div class="ship-card__spec"><span>开尔文</span><span>NCC-0514</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-kelvin" aria-label="查看开尔文级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="constitution-kelvin" data-ship-card data-search="宪法级（开尔文变体） constitution (kelvin) 重型巡洋舰 开尔文" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/constitution-kelvin.svg" alt="宪法级（开尔文变体）（Constitution (Kelvin)）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-064</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>宪法级（开尔文变体）</b><span>Constitution (Kelvin)</span></div>
+        <div class="ship-card__role">重型巡洋舰</div>
+        <div class="ship-card__spec"><span>开尔文</span><span>NCC-1701</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-constitution-kelvin" aria-label="查看宪法级（开尔文变体）完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="armstrong" data-ship-card data-search="阿姆斯特朗级 armstrong 轻型巡洋舰 开尔文" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/armstrong.svg" alt="阿姆斯特朗级（Armstrong）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-065</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>阿姆斯特朗级</b><span>Armstrong</span></div>
+        <div class="ship-card__role">轻型巡洋舰</div>
+        <div class="ship-card__spec"><span>开尔文</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-armstrong" aria-label="查看阿姆斯特朗级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="mayflower" data-ship-card data-search="五月花级 mayflower 探索巡洋舰 sto" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/mayflower.svg" alt="五月花级（Mayflower）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-066</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>五月花级</b><span>Mayflower</span></div>
+        <div class="ship-card__role">探索巡洋舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>NCC-2364-F</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-mayflower" aria-label="查看五月花级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="angelou" data-ship-card data-search="安杰卢级 angelou 科学舰 32世纪" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/angelou.svg" alt="安杰卢级（Angelou）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-067</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>安杰卢级</b><span>Angelou</span></div>
+        <div class="ship-card__role">科学舰</div>
+        <div class="ship-card__spec"><span>32世纪</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-angelou" aria-label="查看安杰卢级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="courage" data-ship-card data-search="勇气级 courage 护卫舰 32世纪" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/courage.svg" alt="勇气级（Courage）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-068</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>勇气级</b><span>Courage</span></div>
+        <div class="ship-card__role">护卫舰</div>
+        <div class="ship-card__spec"><span>32世纪</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-courage" aria-label="查看勇气级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="eisenberg" data-ship-card data-search="艾森伯格级 eisenberg 科学舰 32世纪" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/eisenberg.svg" alt="艾森伯格级（Eisenberg）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-069</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>艾森伯格级</b><span>Eisenberg</span></div>
+        <div class="ship-card__role">科学舰</div>
+        <div class="ship-card__spec"><span>32世纪</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-eisenberg" aria-label="查看艾森伯格级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="mars" data-ship-card data-search="火星级 mars 战列舰 sto" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/mars.svg" alt="火星级（Mars）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-070</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>火星级</b><span>Mars</span></div>
+        <div class="ship-card__role">战列舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-mars" aria-label="查看火星级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="saturn" data-ship-card data-search="土星级 saturn 战列舰 sto" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/saturn.svg" alt="土星级（Saturn）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-071</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>土星级</b><span>Saturn</span></div>
+        <div class="ship-card__role">战列舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-saturn" aria-label="查看土星级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="intrepid-32c" data-ship-card data-search="探险者级（32 世纪新版） intrepid (32c) 探索巡洋舰 32世纪" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/intrepid-32c.svg" alt="探险者级（32 世纪新版）（Intrepid (32C)）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-072</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>探险者级（32 世纪新版）</b><span>Intrepid (32C)</span></div>
+        <div class="ship-card__role">探索巡洋舰</div>
+        <div class="ship-card__spec"><span>32世纪</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-intrepid-32c" aria-label="查看探险者级（32 世纪新版）完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="crossfield-32c" data-ship-card data-search="克罗斯菲尔德级（32 世纪改装） crossfield (32c refit) 科学舰 32世纪" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/crossfield-32c.svg" alt="克罗斯菲尔德级（32 世纪改装）（Crossfield (32C Refit)）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-073</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>克罗斯菲尔德级（32 世纪改装）</b><span>Crossfield (32C Refit)</span></div>
+        <div class="ship-card__role">科学舰</div>
+        <div class="ship-card__spec"><span>32世纪</span><span>—</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-crossfield-32c" aria-label="查看克罗斯菲尔德级（32 世纪改装）完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="galaxy-x" data-ship-card data-search="银河无畏级 galaxy-x 无畏战列舰 正史" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/galaxy-x.svg" alt="银河无畏级（Galaxy-X）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-074</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>银河无畏级</b><span>Galaxy-X</span></div>
+        <div class="ship-card__role">无畏战列舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NCC-1701-D</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-galaxy-x" aria-label="查看银河无畏级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="jamestown" data-ship-card data-search="詹姆斯敦级 jamestown 远征母舰 扩展" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/jamestown.svg" alt="詹姆斯敦级（Jamestown）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-075</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>詹姆斯敦级</b><span>Jamestown</span></div>
+        <div class="ship-card__role">远征母舰</div>
+        <div class="ship-card__spec"><span>扩展</span><span>NCC-92500</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-jamestown" aria-label="查看詹姆斯敦级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="yorktown" data-ship-card data-search="约克城级 yorktown 科学巡洋舰 sto" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/yorktown.svg" alt="约克城级（Yorktown）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-076</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>约克城级</b><span>Yorktown</span></div>
+        <div class="ship-card__role">科学巡洋舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>NCC-1701-F</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-yorktown" aria-label="查看约克城级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="kirk" data-ship-card data-search="柯克级 kirk 时空战列巡洋舰 sto" data-delay="1">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/kirk.svg" alt="柯克级（Kirk）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-077</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>柯克级</b><span>Kirk</span></div>
+        <div class="ship-card__role">时空战列巡洋舰</div>
+        <div class="ship-card__spec"><span>STO</span><span>NCC-1701-K</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-kirk" aria-label="查看柯克级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="universe" data-ship-card data-search="宇宙级 universe 时空探索舰 正史" data-delay="2">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/universe.svg" alt="宇宙级（Universe）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-078</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>宇宙级</b><span>Universe</span></div>
+        <div class="ship-card__role">时空探索舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NCC-1701-J</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-universe" aria-label="查看宇宙级完整档案"></button>
+    </article>
+<article class="ship-card ship-card--compact reveal" id="athena" data-ship-card data-search="雅典娜号 uss athena 训练舰 正史" data-delay="0">
+      
+      <div class="ship-card__visual">
+        <img src="assets/img/ships/athena.svg" alt="雅典娜号（USS Athena）星舰俯视图解" loading="lazy" width="800" height="480">
+        <span class="ship-card__idx">SC-079</span>
+      </div>
+      <div class="ship-card__body">
+        <div class="ship-card__name"><b>雅典娜号</b><span>USS Athena</span></div>
+        <div class="ship-card__role">训练舰</div>
+        <div class="ship-card__spec"><span>正史</span><span>NCC-82001（暂定）</span></div>
+      </div>
+      <button class="ship-card__open" data-dialog="ship-athena" aria-label="查看雅典娜号完整档案"></button>
+    </article>
+    </div>
+    <p class="note reveal" style="margin-top:26px" data-filter-empty hidden>没有找到匹配的舰级。请尝试中文名、英文名或任务类型。</p>
+    <p class="note reveal" style="margin-top:26px">点击任意舰级可打开完整档案。<br>舰级图像为本项目绘制的技术示意图（非官方剧照）；技术参数以《星际迷航》各系列、《星际迷航 Online》、开尔文时间线与爱好者扩展资料为基础整理，未公开的数据以「联邦档案未收录」标注。</p>
+  </div>
+</section>
+
+<div class="container"><div class="section-line"></div></div>
+
+<section class="section" id="warp-teaser">
+  <div class="container">
+    <div class="quote-panel reveal">
+      <div class="split" style="align-items:center">
+        <div>
+          <span class="kicker">Technical Archive · Warp Propulsion</span>
+          <h2 style="font-size:clamp(26px,3.2vw,40px);margin-top:12px">曲速推进系统</h2>
+          <p style="margin-top:14px;color:var(--ink-3);font-size:15px;max-width:38em">曲速引擎是联邦星舰的心脏：从科克伦的连续体扭曲推进，到银河级的物质/反物质反应组件、曲速场线圈与紧急关车程序。完整技术档案已收录。</p>
+          <div class="cta__actions" style="margin-top:24px">
+            <a class="btn btn--primary" href="warp.html">阅读技术档案
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12h14M12 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+        <figure class="figure" style="margin:0">
+          <div class="figure__frame">
+            <img src="assets/img/carousel-ring.jpg" alt="环形星舰的曲速场结构示意" loading="lazy" width="1600" height="900">
+          </div>
+          <figcaption><span>曲速场结构 · 技术示意</span><b>WPS-5.0</b></figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="philosophy">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div>
+        <span class="sec-head__index">Design Notes</span>
+        <h2>造舰，<br><em>也是一种宪法实践</em></h2>
+      </div>
+      <p class="sec-head__lead">联邦星舰不是武器平台，而是移动的联邦领土。它的设计必须同时回答工程问题与伦理问题。</p>
+    </div>
+    <div class="split">
+      <div class="reveal">
+        <p class="two-col-text">每一型联邦星舰都遵循同一套底层逻辑：科学能力优先于火力，居住性优先于装甲，可撤离性优先于死守。银河级把学校与家庭带上船，无畏级则证明最小的舰体也能承担最重的责任。到了 32 世纪，可编程物质与分离式引擎舱让「舰体」第一次成为一个可以商量的概念。<br><br>这些设计并非没有代价。更大的舰体意味着更多的生命暴露在深空风险中；更强的火力意味着更高的误判可能。联邦的回应不是停止造舰，而是把「最高指导原则」写进每一艘星舰的作战规程：在开火之前，先确认对方是否真的没有别的选择。</p>
+      </div>
+      <div class="reveal" data-delay="1">
+        <div class="quote-panel" style="padding:clamp(26px,3vw,40px)">
+          <span class="kicker">Starfleet Corps of Engineers</span>
+          <blockquote style="font-size:clamp(18px,2vw,23px);margin-top:12px">「我们建造的不是船，是让陌生人愿意彼此靠近的理由。」</blockquote>
+          <figcaption>星际舰队工程兵团 · 造舰手册序言</figcaption>
+          <div class="badge-row" style="margin-top:22px">
+            <span class="tag tag--gold">和平探索</span>
+            <span class="tag">最高指导原则</span>
+            <span class="tag">可撤离设计</span>
+            <span class="tag">跨物种居住</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="cta__bg"><img src="assets/img/warp-cta.jpg" alt="" aria-hidden="true" loading="lazy" width="1800" height="900"></div>
+  <div class="container cta__inner">
+    <div class="reveal">
+      <p class="eyebrow eyebrow--gold"><span class="dot"></span>Choose Your Ship</p>
+      <h2>每一艘船，<br><em>都在等它的船员</em>。</h2>
+      <p>如果你已经找到想登上的那一艘，下一步是了解它属于哪一支舰队、停靠在哪个船坞，以及它下一次启航的星历。</p>
+      <div class="cta__actions">
+        <a class="btn btn--primary" href="starfleet.html">返回星际舰队
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12h14M12 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn" href="academy.html">申请加入舰队</a>
+      </div>
+    </div>
+    <div class="cta__seal reveal" data-delay="1">
+      <img src="assets/img/federation-seal.jpg" alt="星际联邦徽记" loading="lazy" width="640" height="640">
+    </div>
+  </div>
+</section>
+
+<dialog class="ship-dialog" id="ship-constitution" aria-labelledby="ship-constitution-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/constitution.svg" alt="宪法级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-001</span><span>NCC-1700</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">重型巡洋舰 · 正史设定</span>
+      <h2 id="ship-constitution-title">宪法级<span>CONSTITUTION CLASS</span></h2>
+      <p class="ship-dialog__desc">23 世纪联邦探索精神的化身。圆形主舰体、双曲速舱与可分离碟部，构成了此后两个世纪星舰设计的母题。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NCC-1700</dd></div><div><dt>全长</dt><dd>289 m</dd></div><div><dt>编制乘员</dt><dd>430</dd></div><div><dt>任务类型</dt><dd>重型巡洋舰</dd></div><div><dt>设定来源</dt><dd>正史设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="tag">企业号 NCC-1701</span><span class="tag">挑战号 NCC-1764</span><span class="tag">宪法号 NCC-1700</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-miranda" aria-labelledby="ship-miranda-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/miranda.svg" alt="米兰达级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-002</span><span>NCC-1864</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">轻型巡洋舰 · 正史设定</span>
+      <h2 id="ship-miranda-title">米兰达级<span>MIRANDA CLASS</span></h2>
+      <p class="ship-dialog__desc">由宪法级工程舰体演化而来的多用途轻型巡洋舰，可加装任务吊舱，服役时间跨越近一个世纪。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NCC-1864</dd></div><div><dt>全长</dt><dd>237 m</dd></div><div><dt>编制乘员</dt><dd>220</dd></div><div><dt>任务类型</dt><dd>轻型巡洋舰</dd></div><div><dt>设定来源</dt><dd>正史设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="tag">信赖号 NCC-1864</span><span class="tag">萨拉托加号 NCC-1887</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-saber" aria-labelledby="ship-saber-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/saber.svg" alt="军刀级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-003</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">护卫舰 · 正史设定</span>
+      <h2 id="ship-saber-title">军刀级<span>SABER CLASS</span></h2>
+      <p class="ship-dialog__desc">为快速反应与边境巡逻设计的紧凑型护卫舰，强调速度与低维护成本。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>223 m</dd></div><div><dt>编制乘员</dt><dd>40</dd></div><div><dt>任务类型</dt><dd>护卫舰</dd></div><div><dt>设定来源</dt><dd>正史设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-oberth" aria-labelledby="ship-oberth-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/oberth.svg" alt="奥伯特级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-004</span><span>NCC-638</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">科学舰 · 正史设定</span>
+      <h2 id="ship-oberth-title">奥伯特级<span>OBERTH CLASS</span></h2>
+      <p class="ship-dialog__desc">联邦最小的深空科考舰之一。小型碟部与一对长曲速舱之间悬挂着可更换的科学任务舱。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NCC-638</dd></div><div><dt>全长</dt><dd>120 m</dd></div><div><dt>编制乘员</dt><dd>80</dd></div><div><dt>任务类型</dt><dd>科学舰</dd></div><div><dt>设定来源</dt><dd>正史设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="tag">格里索姆号 NCC-638</span><span class="tag">飞马号 NCC-53847</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-cheyenne" aria-labelledby="ship-cheyenne-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/cheyenne.svg" alt="夏延级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-005</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">轻型巡洋舰 · 正史设定</span>
+      <h2 id="ship-cheyenne-title">夏延级<span>CHEYENNE CLASS</span></h2>
+      <p class="ship-dialog__desc">24 世纪中叶的轻型巡洋舰，采用四曲速舱布局，在沃尔夫 359 战役中损失多艘。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>约 350 m</dd></div><div><dt>编制乘员</dt><dd>150</dd></div><div><dt>任务类型</dt><dd>轻型巡洋舰</dd></div><div><dt>设定来源</dt><dd>正史设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-akira" aria-labelledby="ship-akira-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/akira.svg" alt="明级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-006</span><span>NX-62497</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">打击巡洋舰 · 正史设定</span>
+      <h2 id="ship-akira-title">明级<span>AKIRA CLASS</span></h2>
+      <p class="ship-dialog__desc">以双体舰体、机库甲板与重型鱼雷武装著称，是联邦舰队中最具攻击性的中型平台之一。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NX-62497</dd></div><div><dt>全长</dt><dd>464 m</dd></div><div><dt>编制乘员</dt><dd>500</dd></div><div><dt>任务类型</dt><dd>打击巡洋舰</dd></div><div><dt>设定来源</dt><dd>正史设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="tag">明号 NX-62497</span><span class="tag">雷霆号 NCC-63549</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-olympic" aria-labelledby="ship-olympic-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/olympic.svg" alt="奥林匹克级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-007</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">医疗舰 · 正史设定</span>
+      <h2 id="ship-olympic-title">奥林匹克级<span>OLYMPIC CLASS</span></h2>
+      <p class="ship-dialog__desc">联邦最大的专用医疗舰，环形舰体容纳数十间手术室与隔离病房，可在战区外持续接收伤员。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>约 600 m</dd></div><div><dt>编制乘员</dt><dd>750</dd></div><div><dt>任务类型</dt><dd>医疗舰</dd></div><div><dt>设定来源</dt><dd>正史设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-nova" aria-labelledby="ship-nova-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/nova.svg" alt="新星级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-008</span><span>NCC-73515</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">科学舰 · 正史设定</span>
+      <h2 id="ship-nova-title">新星级<span>NOVA CLASS</span></h2>
+      <p class="ship-dialog__desc">小巧而高速的科考舰，常用于近域测绘与行星调查。航海家号的孪生舰种之一。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NCC-73515</dd></div><div><dt>全长</dt><dd>221 m</dd></div><div><dt>编制乘员</dt><dd>80</dd></div><div><dt>任务类型</dt><dd>科学舰</dd></div><div><dt>设定来源</dt><dd>正史设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="tag">新星号 NCC-73515</span><span class="tag">春分号 NCC-72381</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-nebula" aria-labelledby="ship-nebula-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/nebula.svg" alt="星云级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-009</span><span>NCC-60147</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">科学巡洋舰 · 正史设定</span>
+      <h2 id="ship-nebula-title">星云级<span>NEBULA CLASS</span></h2>
+      <p class="ship-dialog__desc">银河级的简化型，后部巨大的任务舱可更换为传感器、医疗、战术或机库模块。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NCC-60147</dd></div><div><dt>全长</dt><dd>442 m</dd></div><div><dt>编制乘员</dt><dd>750</dd></div><div><dt>任务类型</dt><dd>科学巡洋舰</dd></div><div><dt>设定来源</dt><dd>正史设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="tag">星云号 NCC-60147</span><span class="tag">凤凰号 NCC-65420</span><span class="tag">邦联号 NCC-62100</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-excelsior" aria-labelledby="ship-excelsior-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/excelsior.svg" alt="精进级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-010</span><span>NX-2000</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">战列巡洋舰 · 正史设定</span>
+      <h2 id="ship-excelsior-title">精进级<span>EXCELSIOR CLASS</span></h2>
+      <p class="ship-dialog__desc">联邦第一型以超曲速为目标设计的主力舰。虽原型失败，却凭可靠性与续航服役近一个世纪。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NX-2000</dd></div><div><dt>全长</dt><dd>467 m</dd></div><div><dt>编制乘员</dt><dd>750</dd></div><div><dt>任务类型</dt><dd>战列巡洋舰</dd></div><div><dt>设定来源</dt><dd>正史设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="tag">精进号 NX-2000</span><span class="tag">企业号 NCC-1701-B</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-ambassador" aria-labelledby="ship-ambassador-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/ambassador.svg" alt="大使级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-011</span><span>NX-10521</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">重型巡洋舰 · 正史设定</span>
+      <h2 id="ship-ambassador-title">大使级<span>AMBASSADOR CLASS</span></h2>
+      <p class="ship-dialog__desc">银河级之前的联邦旗舰型，以强大的外交与科研能力承担远疆联络任务。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NX-10521</dd></div><div><dt>全长</dt><dd>526 m</dd></div><div><dt>编制乘员</dt><dd>700</dd></div><div><dt>任务类型</dt><dd>重型巡洋舰</dd></div><div><dt>设定来源</dt><dd>正史设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="tag">大使号 NX-10521</span><span class="tag">企业号 NCC-1701-C</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-galaxy" aria-labelledby="ship-galaxy-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/galaxy.svg" alt="银河级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-012</span><span>NCC-70637</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">探索巡洋舰 · 正史设定</span>
+      <h2 id="ship-galaxy-title">银河级<span>GALAXY CLASS</span></h2>
+      <p class="ship-dialog__desc">24 世纪联邦旗舰的代名词。学校、剧场、植物园与数千名船员家属共同生活其中，是一座会飞的城市。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NCC-70637</dd></div><div><dt>全长</dt><dd>641 m</dd></div><div><dt>编制乘员</dt><dd>1,012</dd></div><div><dt>任务类型</dt><dd>探索巡洋舰</dd></div><div><dt>设定来源</dt><dd>正史设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="tag">企业号 NCC-1701-D</span><span class="tag">银河号 NCC-70637</span><span class="tag">奥德赛号 NCC-71832</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-defiant" aria-labelledby="ship-defiant-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/defiant.svg" alt="无畏级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-013</span><span>NX-74205</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">战术护卫舰 · 正史设定</span>
+      <h2 id="ship-defiant-title">无畏级<span>DEFIANT CLASS</span></h2>
+      <p class="ship-dialog__desc">为对抗博格而设计的紧凑型战舰。体积只有银河级的四分之一，火力却足以单独撕开一艘方块。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NX-74205</dd></div><div><dt>全长</dt><dd>170 m</dd></div><div><dt>编制乘员</dt><dd>50</dd></div><div><dt>任务类型</dt><dd>战术护卫舰</dd></div><div><dt>设定来源</dt><dd>正史设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="tag">无畏号 NX-74205</span><span class="tag">圣保罗号 NCC-75633</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-intrepid" aria-labelledby="ship-intrepid-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/intrepid.svg" alt="探险者级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-014</span><span>NCC-74600</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">远程探索舰 · 正史设定</span>
+      <h2 id="ship-intrepid-title">探险者级<span>INTREPID CLASS</span></h2>
+      <p class="ship-dialog__desc">为长期深空任务设计的高速探索舰，可降落舰体与生物神经凝胶包让它适应极端环境。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NCC-74600</dd></div><div><dt>全长</dt><dd>344 m</dd></div><div><dt>编制乘员</dt><dd>150</dd></div><div><dt>任务类型</dt><dd>远程探索舰</dd></div><div><dt>设定来源</dt><dd>正史设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="tag">航海家号 NCC-74656</span><span class="tag">探险者号 NCC-74600</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-prometheus" aria-labelledby="ship-prometheus-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/prometheus.svg" alt="普罗米修斯级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-015</span><span>NX-59650</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">战列巡洋舰 · 正史设定</span>
+      <h2 id="ship-prometheus-title">普罗米修斯级<span>PROMETHEUS CLASS</span></h2>
+      <p class="ship-dialog__desc">搭载多矢量攻击模式：舰体可在战斗中分裂为三个独立战斗单元，是联邦最激进的战术实验之一。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NX-59650</dd></div><div><dt>全长</dt><dd>415 m</dd></div><div><dt>编制乘员</dt><dd>141</dd></div><div><dt>任务类型</dt><dd>战列巡洋舰</dd></div><div><dt>设定来源</dt><dd>正史设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="tag">普罗米修斯号 NX-59650</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-sovereign" aria-labelledby="ship-sovereign-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/sovereign.svg" alt="元首级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-016</span><span>NX-73811</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">旗舰战列舰 · 正史设定</span>
+      <h2 id="ship-sovereign-title">元首级<span>SOVEREIGN CLASS</span></h2>
+      <p class="ship-dialog__desc">为应对博格威胁而生的高速战列舰。量子鱼雷与再生护盾使其在探索与作战之间取得罕见平衡。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NX-73811</dd></div><div><dt>全长</dt><dd>685 m</dd></div><div><dt>编制乘员</dt><dd>855</dd></div><div><dt>任务类型</dt><dd>旗舰战列舰</dd></div><div><dt>设定来源</dt><dd>正史设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="tag">企业号 NCC-1701-E</span><span class="tag">元首号 NX-73811</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-luna" aria-labelledby="ship-luna-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/luna.svg" alt="月神级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-017</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">科学巡洋舰 · 正史设定</span>
+      <h2 id="ship-luna-title">月神级<span>LUNA CLASS</span></h2>
+      <p class="ship-dialog__desc">25 世纪初服役的新一代科学巡洋舰，兼顾深空探测与舰队支援。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>约 450 m</dd></div><div><dt>编制乘员</dt><dd>350</dd></div><div><dt>任务类型</dt><dd>科学巡洋舰</dd></div><div><dt>设定来源</dt><dd>正史设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-vesta" aria-labelledby="ship-vesta-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/vesta.svg" alt="维斯塔级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-018</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">探索巡洋舰 · 扩展设定（非正史）</span>
+      <h2 id="ship-vesta-title">维斯塔级<span>VESTA CLASS</span></h2>
+      <p class="ship-dialog__desc">源自小说设定的长航程探索舰，以大型传感器阵列与量子滑流推进见长。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>约 700 m</dd></div><div><dt>编制乘员</dt><dd>800</dd></div><div><dt>任务类型</dt><dd>探索巡洋舰</dd></div><div><dt>设定来源</dt><dd>扩展设定（非正史）</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-odyssey" aria-labelledby="ship-odyssey-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/odyssey.svg" alt="奥德赛级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-019</span><span>NCC-1701-F</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">旗舰探索舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-odyssey-title">奥德赛级<span>ODYSSEY CLASS</span></h2>
+      <p class="ship-dialog__desc">25 世纪联邦舰队旗舰。模块化任务舱、量子滑流与舰载机库，使一舰可同时承担探索、外交与指挥。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NCC-1701-F</dd></div><div><dt>全长</dt><dd>1,061 m</dd></div><div><dt>编制乘员</dt><dd>2,000</dd></div><div><dt>任务类型</dt><dd>旗舰探索舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="tag">企业号 NCC-1701-F</span><span class="tag">奥德赛号 NX-97000</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-chimera" aria-labelledby="ship-chimera-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/chimera.svg" alt="奇美拉级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-020</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">战术护卫舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-chimera-title">奇美拉级<span>CHIMERA CLASS</span></h2>
+      <p class="ship-dialog__desc">以四曲速舱与重型前向火力为核心的战术舰，常作为舰队突击矛头。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>战术护卫舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-avenger" aria-labelledby="ship-avenger-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/avenger.svg" alt="复仇者级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-021</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">战斗巡洋舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-avenger-title">复仇者级<span>AVENGER CLASS</span></h2>
+      <p class="ship-dialog__desc">25 世纪的战斗巡洋舰，强调火力投射与装甲生存性，是联邦对高强度冲突的回应。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>战斗巡洋舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-ranger" aria-labelledby="ship-ranger-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/ranger.svg" alt="游骑兵级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-022</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">轻型巡洋舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-ranger-title">游骑兵级<span>RANGER CLASS</span></h2>
+      <p class="ship-dialog__desc">23 世纪中期的轻型巡洋舰，承担护航、巡逻与边境警戒任务。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>轻型巡洋舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-gagarin" aria-labelledby="ship-gagarin-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/gagarin.svg" alt="加加林级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-023</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">重型巡洋舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-gagarin-title">加加林级<span>GAGARIN CLASS</span></h2>
+      <p class="ship-dialog__desc">以苏联宇航员加加林命名的重型巡洋舰，兼顾舰队决战与行星登陆支援。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>重型巡洋舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-eclipse" aria-labelledby="ship-eclipse-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/eclipse.svg" alt="日蚀级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-024</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">战斗巡洋舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-eclipse-title">日蚀级<span>ECLIPSE CLASS</span></h2>
+      <p class="ship-dialog__desc">25 世纪后期的主力战斗巡洋舰，配备重型相位阵列与多层护盾。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>战斗巡洋舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-arbiter" aria-labelledby="ship-arbiter-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/arbiter.svg" alt="仲裁者级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-025</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">战列巡洋舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-arbiter-title">仲裁者级<span>ARBITER CLASS</span></h2>
+      <p class="ship-dialog__desc">以战场统治力为设计目标的战列巡洋舰，常担任舰队旗舰。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>战列巡洋舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-europa" aria-labelledby="ship-europa-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/europa.svg" alt="欧罗巴级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-026</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">重型巡洋舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-europa-title">欧罗巴级<span>EUROPA CLASS</span></h2>
+      <p class="ship-dialog__desc">木星轨道船坞建造的重型巡洋舰，强调结构强度与长周期部署。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>重型巡洋舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-jupiter" aria-labelledby="ship-jupiter-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/jupiter.svg" alt="木星级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-027</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">航母 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-jupiter-title">木星级<span>JUPITER CLASS</span></h2>
+      <p class="ship-dialog__desc">联邦最大的舰载机母舰之一，可同时释放多个战斗机中队与支援艇。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>航母</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-walker" aria-labelledby="ship-walker-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/walker.svg" alt="沃克级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-028</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">科学舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-walker-title">沃克级<span>WALKER CLASS</span></h2>
+      <p class="ship-dialog__desc">以深空观测与异常现象研究为专长的科学舰。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>科学舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-andromeda" aria-labelledby="ship-andromeda-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/andromeda.svg" alt="仙女座级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-029</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">探索巡洋舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-andromeda-title">仙女座级<span>ANDROMEDA CLASS</span></h2>
+      <p class="ship-dialog__desc">25 世纪的远程探索巡洋舰，配备新一代传感器与量子滑流引擎。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>探索巡洋舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-narendra" aria-labelledby="ship-narendra-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/narendra.svg" alt="纳伦德拉级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-030</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">重型巡洋舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-narendra-title">纳伦德拉级<span>NARENDRA CLASS</span></h2>
+      <p class="ship-dialog__desc">以纳伦德拉三号星战役命名的重型巡洋舰，设计中强调多目标交战能力。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>重型巡洋舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-klein" aria-labelledby="ship-klein-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/klein.svg" alt="克莱因级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-031</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">科学舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-klein-title">克莱因级<span>KLEIN CLASS</span></h2>
+      <p class="ship-dialog__desc">以理论物理学家命名的紧凑型科学舰，专注子空间与高能物理实验。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>科学舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-lafayette" aria-labelledby="ship-lafayette-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/lafayette.svg" alt="拉法叶级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-032</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">轻型巡洋舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-lafayette-title">拉法叶级<span>LAFAYETTE CLASS</span></h2>
+      <p class="ship-dialog__desc">灵活的中型巡洋舰，适合护航、侦察与外交投送。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>轻型巡洋舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-einstein" aria-labelledby="ship-einstein-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/einstein.svg" alt="爱因斯坦级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-033</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">科学舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-einstein-title">爱因斯坦级<span>EINSTEIN CLASS</span></h2>
+      <p class="ship-dialog__desc">以相对论之父命名的科学舰，搭载联邦最精密的时空测量阵列。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>科学舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-edison" aria-labelledby="ship-edison-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/edison.svg" alt="爱迪生级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-034</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">重型巡洋舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-edison-title">爱迪生级<span>EDISON CLASS</span></h2>
+      <p class="ship-dialog__desc">以工程与能源实验见长的重型巡洋舰，常被派往新建殖民地。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>重型巡洋舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-freedom" aria-labelledby="ship-freedom-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/freedom.svg" alt="自由级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-035</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">护卫舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-freedom-title">自由级<span>FREEDOM CLASS</span></h2>
+      <p class="ship-dialog__desc">轻量化的边境护卫舰，造价低廉、部署灵活。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>护卫舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-hestia" aria-labelledby="ship-hestia-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/hestia.svg" alt="赫斯提亚级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-036</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">护卫舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-hestia-title">赫斯提亚级<span>HESTIA CLASS</span></h2>
+      <p class="ship-dialog__desc">以炉灶女神命名的护卫舰，擅长要地防御与灾民撤离。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>护卫舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-hermes" aria-labelledby="ship-hermes-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/hermes.svg" alt="赫尔墨斯级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-037</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">侦察舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-hermes-title">赫尔墨斯级<span>HERMES CLASS</span></h2>
+      <p class="ship-dialog__desc">高速侦察舰，负责前沿情报收集与通讯中继。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>侦察舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-hephaestus" aria-labelledby="ship-hephaestus-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/hephaestus.svg" alt="赫菲斯托斯级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-038</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">工程支援舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-hephaestus-title">赫菲斯托斯级<span>HEPHAESTUS CLASS</span></h2>
+      <p class="ship-dialog__desc">移动船坞与工程支援舰，可在战区前沿修复受损星舰。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>工程支援舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-solanae" aria-labelledby="ship-solanae-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/solanae.svg" alt="索拉内级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-039</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">科学舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-solanae-title">索拉内级<span>SOLANAE CLASS</span></h2>
+      <p class="ship-dialog__desc">源自索拉内文明的环形舰体设计，被联邦改造为深空研究平台。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>科学舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-montgomery" aria-labelledby="ship-montgomery-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/montgomery.svg" alt="蒙哥马利级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-040</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">轻型巡洋舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-montgomery-title">蒙哥马利级<span>MONTGOMERY CLASS</span></h2>
+      <p class="ship-dialog__desc">以星际舰队工程师蒙哥马利·斯科特命名的工程巡洋舰。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>轻型巡洋舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-omega" aria-labelledby="ship-omega-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/omega.svg" alt="欧米伽级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-041</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">战列舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-omega-title">欧米伽级<span>OMEGA CLASS</span></h2>
+      <p class="ship-dialog__desc">联邦武库中最沉重的战列舰之一，设计围绕生存性与火力展开。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>战列舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-helios" aria-labelledby="ship-helios-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/helios.svg" alt="赫利俄斯级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-042</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">航母 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-helios-title">赫利俄斯级<span>HELIOS CLASS</span></h2>
+      <p class="ship-dialog__desc">以太阳神命名的舰载机母舰，机库容量与指挥系统均为舰队顶级。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>航母</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-cardenas" aria-labelledby="ship-cardenas-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/cardenas.svg" alt="卡德纳斯级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-043</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">重型巡洋舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-cardenas-title">卡德纳斯级<span>CARDENAS CLASS</span></h2>
+      <p class="ship-dialog__desc">23 世纪中叶的试验型巡洋舰，参与过多个联邦秘密项目。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>重型巡洋舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-atlas" aria-labelledby="ship-atlas-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/atlas.svg" alt="阿特拉斯级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-044</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">战列舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-atlas-title">阿特拉斯级<span>ATLAS CLASS</span></h2>
+      <p class="ship-dialog__desc">以泰坦神族命名的重型战列舰，承担舰队核心突破任务。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>战列舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-blizzard" aria-labelledby="ship-blizzard-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/blizzard.svg" alt="暴风雪级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-045</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">航母 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-blizzard-title">暴风雪级<span>BLIZZARD CLASS</span></h2>
+      <p class="ship-dialog__desc">极地环境支援母舰，可在恶劣条件下维持整支远征队。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>航母</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-yamato" aria-labelledby="ship-yamato-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/yamato.svg" alt="大和级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-046</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">战列舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-yamato-title">大和级<span>YAMATO CLASS</span></h2>
+      <p class="ship-dialog__desc">以古代地球战舰命名的战列舰，强调远程火力与指挥能力。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>战列舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-verity" aria-labelledby="ship-verity-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/verity.svg" alt="真理级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-047</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">战列舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-verity-title">真理级<span>VERITY CLASS</span></h2>
+      <p class="ship-dialog__desc">25 世纪后期的舰队旗舰型战列舰。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>战列舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-palatine" aria-labelledby="ship-palatine-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/palatine.svg" alt="帕拉蒂尼级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-048</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">战列舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-palatine-title">帕拉蒂尼级<span>PALATINE CLASS</span></h2>
+      <p class="ship-dialog__desc">以罗马七丘之一命名的战列舰，常驻核心星区。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>战列舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-esquiline" aria-labelledby="ship-esquiline-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/esquiline.svg" alt="埃斯奎利诺级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-049</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">战列舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-esquiline-title">埃斯奎利诺级<span>ESQUILINE CLASS</span></h2>
+      <p class="ship-dialog__desc">与帕拉蒂尼级同源的战列舰，侧重护盾与电子战。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>战列舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-brigid" aria-labelledby="ship-brigid-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/brigid.svg" alt="布里吉德级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-050</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">轻型巡洋舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-brigid-title">布里吉德级<span>BRIGID CLASS</span></h2>
+      <p class="ship-dialog__desc">以凯尔特女神命名的多用途巡洋舰。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>轻型巡洋舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-crossfield" aria-labelledby="ship-crossfield-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/crossfield.svg" alt="克罗斯菲尔德级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-051</span><span>NCC-1031</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">科学实验舰 · 正史设定</span>
+      <h2 id="ship-crossfield-title">克罗斯菲尔德级<span>CROSSFIELD CLASS</span></h2>
+      <p class="ship-dialog__desc">为深空实验而生的科研平台，搭载跨时代的孢子位移引擎，可在数秒内跨越数百光年。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NCC-1031</dd></div><div><dt>全长</dt><dd>750 m</dd></div><div><dt>编制乘员</dt><dd>136</dd></div><div><dt>任务类型</dt><dd>科学实验舰</dd></div><div><dt>设定来源</dt><dd>正史设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="tag">发现号 NCC-1031</span><span class="tag">格伦号 NCC-1030</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-merian" aria-labelledby="ship-merian-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/merian.svg" alt="梅里安级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-052</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">科学舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-merian-title">梅里安级<span>MERIAN CLASS</span></h2>
+      <p class="ship-dialog__desc">以博物学家梅里安命名的科学舰，专注异星生态与行星勘测。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>科学舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-inquiry" aria-labelledby="ship-inquiry-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/inquiry.svg" alt="问询级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-053</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">战列巡洋舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-inquiry-title">问询级<span>INQUIRY CLASS</span></h2>
+      <p class="ship-dialog__desc">25 世纪末的主力战列巡洋舰，在 2399 年的战斗中首次大规模亮相。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>战列巡洋舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-sagan" aria-labelledby="ship-sagan-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/sagan.svg" alt="萨根级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-054</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">探索巡洋舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-sagan-title">萨根级<span>SAGAN CLASS</span></h2>
+      <p class="ship-dialog__desc">以天文学家卡尔·萨根命名的探索舰，面向银河系外缘任务。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>探索巡洋舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-duderstadt" aria-labelledby="ship-duderstadt-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/duderstadt.svg" alt="杜德施塔特级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-055</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">科学舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-duderstadt-title">杜德施塔特级<span>DUDERSTADT CLASS</span></h2>
+      <p class="ship-dialog__desc">以星际舰队造船工程师命名的科学舰，配备实验性推进与传感器系统。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>科学舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-echelon" aria-labelledby="ship-echelon-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/echelon.svg" alt="梯队级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-056</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">战列舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-echelon-title">梯队级<span>ECHELON CLASS</span></h2>
+      <p class="ship-dialog__desc">25 世纪后期的舰队战列舰，强调协同作战数据链。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>战列舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-okinawa" aria-labelledby="ship-okinawa-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/okinawa.svg" alt="冲绳级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-057</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">科学舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-okinawa-title">冲绳级<span>OKINAWA CLASS</span></h2>
+      <p class="ship-dialog__desc">以地球冲绳岛命名的科学舰，长于海洋行星与生态研究。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>科学舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-proxima" aria-labelledby="ship-proxima-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/proxima.svg" alt="比邻星级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-058</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">护卫舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-proxima-title">比邻星级<span>PROXIMA CLASS</span></h2>
+      <p class="ship-dialog__desc">以比邻星命名的近域护卫舰，常用于殖民地防御。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>护卫舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-pollux" aria-labelledby="ship-pollux-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/pollux.svg" alt="北河三级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-059</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">运输舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-pollux-title">北河三级<span>POLLUX CLASS</span></h2>
+      <p class="ship-dialog__desc">以双子座北河三命名的运输舰，负责跨星区物资补给。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>运输舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-alameda" aria-labelledby="ship-alameda-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/alameda.svg" alt="阿拉米达级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-060</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">支援舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-alameda-title">阿拉米达级<span>ALAMEDA CLASS</span></h2>
+      <p class="ship-dialog__desc">以旧金山湾阿拉米达岛命名的支援舰，可搭载工程与医疗模块。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>支援舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-warden" aria-labelledby="ship-warden-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/warden.svg" alt="典狱长级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-061</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">战列舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-warden-title">典狱长级<span>WARDEN CLASS</span></h2>
+      <p class="ship-dialog__desc">以监狱看守者命名的重装战列舰，承担要地与战俘营防卫。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>战列舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-newton" aria-labelledby="ship-newton-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/newton.svg" alt="牛顿级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-062</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">轻型巡洋舰 · 开尔文时间线</span>
+      <h2 id="ship-newton-title">牛顿级<span>NEWTON CLASS</span></h2>
+      <p class="ship-dialog__desc">开尔文时间线中的中型巡洋舰，设计上更接近 23 世纪的实用主义风格。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>轻型巡洋舰</dd></div><div><dt>设定来源</dt><dd>开尔文时间线</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-kelvin" aria-labelledby="ship-kelvin-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/kelvin.svg" alt="开尔文级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-063</span><span>NCC-0514</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">重型巡洋舰 · 开尔文时间线</span>
+      <h2 id="ship-kelvin-title">开尔文级<span>KELVIN CLASS</span></h2>
+      <p class="ship-dialog__desc">开尔文时间线中企业号的前辈舰，因 2233 年的遭遇事件改变了整个时间线。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NCC-0514</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>重型巡洋舰</dd></div><div><dt>设定来源</dt><dd>开尔文时间线</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="tag">开尔文号 NCC-0514</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-constitution-kelvin" aria-labelledby="ship-constitution-kelvin-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/constitution-kelvin.svg" alt="宪法级（开尔文变体）星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-064</span><span>NCC-1701</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">重型巡洋舰 · 开尔文时间线</span>
+      <h2 id="ship-constitution-kelvin-title">宪法级（开尔文变体）<span>CONSTITUTION (KELVIN) CLASS</span></h2>
+      <p class="ship-dialog__desc">开尔文时间线中的宪法级，舰体更大、工业感更强，是企业号在另一条时间线上的形态。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NCC-1701</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>重型巡洋舰</dd></div><div><dt>设定来源</dt><dd>开尔文时间线</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="tag">企业号 NCC-1701（开尔文）</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-armstrong" aria-labelledby="ship-armstrong-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/armstrong.svg" alt="阿姆斯特朗级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-065</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">轻型巡洋舰 · 开尔文时间线</span>
+      <h2 id="ship-armstrong-title">阿姆斯特朗级<span>ARMSTRONG CLASS</span></h2>
+      <p class="ship-dialog__desc">以第一位登月者命名的开尔文时间线巡洋舰。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>轻型巡洋舰</dd></div><div><dt>设定来源</dt><dd>开尔文时间线</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-mayflower" aria-labelledby="ship-mayflower-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/mayflower.svg" alt="五月花级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-066</span><span>NCC-2364-F</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">探索巡洋舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-mayflower-title">五月花级<span>MAYFLOWER CLASS</span></h2>
+      <p class="ship-dialog__desc">以地球移民船命名的探索巡洋舰，承担新世界开拓与殖民护航。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NCC-2364-F</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>探索巡洋舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="tag">五月花号 NCC-2364-F</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-angelou" aria-labelledby="ship-angelou-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/angelou.svg" alt="安杰卢级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-067</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">科学舰 · 32 世纪设定</span>
+      <h2 id="ship-angelou-title">安杰卢级<span>ANGELOU CLASS</span></h2>
+      <p class="ship-dialog__desc">32 世纪联邦重建时期的新一代科学舰，采用可编程物质与分离式引擎舱。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>科学舰</dd></div><div><dt>设定来源</dt><dd>32 世纪设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-courage" aria-labelledby="ship-courage-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/courage.svg" alt="勇气级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-068</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">护卫舰 · 32 世纪设定</span>
+      <h2 id="ship-courage-title">勇气级<span>COURAGE CLASS</span></h2>
+      <p class="ship-dialog__desc">32 世纪的快速护卫舰，用于护送与时间线边境巡逻。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>护卫舰</dd></div><div><dt>设定来源</dt><dd>32 世纪设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-eisenberg" aria-labelledby="ship-eisenberg-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/eisenberg.svg" alt="艾森伯格级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-069</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">科学舰 · 32 世纪设定</span>
+      <h2 id="ship-eisenberg-title">艾森伯格级<span>EISENBERG CLASS</span></h2>
+      <p class="ship-dialog__desc">以星际舰队军官艾森伯格命名的科学舰，专注量子时空研究。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>科学舰</dd></div><div><dt>设定来源</dt><dd>32 世纪设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-mars" aria-labelledby="ship-mars-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/mars.svg" alt="火星级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-070</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">战列舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-mars-title">火星级<span>MARS CLASS</span></h2>
+      <p class="ship-dialog__desc">以火星船坞命名的战列舰，是联邦核心星区防御的骨干。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>战列舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-saturn" aria-labelledby="ship-saturn-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/saturn.svg" alt="土星级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-071</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">战列舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-saturn-title">土星级<span>SATURN CLASS</span></h2>
+      <p class="ship-dialog__desc">与火星级同期建造的战列舰，侧重远程导弹与电子压制。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>战列舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-intrepid-32c" aria-labelledby="ship-intrepid-32c-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/intrepid-32c.svg" alt="探险者级（32 世纪新版）星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-072</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">探索巡洋舰 · 32 世纪设定</span>
+      <h2 id="ship-intrepid-32c-title">探险者级（32 世纪新版）<span>INTREPID (32C) CLASS</span></h2>
+      <p class="ship-dialog__desc">32 世纪重新设计的探险者级，保留远程探索定位，换装可编程物质舰体。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>探索巡洋舰</dd></div><div><dt>设定来源</dt><dd>32 世纪设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-crossfield-32c" aria-labelledby="ship-crossfield-32c-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/crossfield-32c.svg" alt="克罗斯菲尔德级（32 世纪改装）星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-073</span><span>—</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">科学舰 · 32 世纪设定</span>
+      <h2 id="ship-crossfield-32c-title">克罗斯菲尔德级（32 世纪改装）<span>CROSSFIELD (32C REFIT) CLASS</span></h2>
+      <p class="ship-dialog__desc">克罗斯菲尔德级在 32 世纪接受现代化改装后的形态，用于时空异常研究。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>—</dd></div><div><dt>全长</dt><dd>联邦档案未收录</dd></div><div><dt>编制乘员</dt><dd>联邦档案未收录</dd></div><div><dt>任务类型</dt><dd>科学舰</dd></div><div><dt>设定来源</dt><dd>32 世纪设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-galaxy-x" aria-labelledby="ship-galaxy-x-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/galaxy-x.svg" alt="银河无畏级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-074</span><span>NCC-1701-D</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">无畏战列舰 · 正史设定</span>
+      <h2 id="ship-galaxy-x-title">银河无畏级<span>GALAXY-X CLASS</span></h2>
+      <p class="ship-dialog__desc">银河级的重装改型，第三具曲速舱与脊背相位炮让火力提升近三倍。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NCC-1701-D</dd></div><div><dt>全长</dt><dd>641 m</dd></div><div><dt>编制乘员</dt><dd>1,200</dd></div><div><dt>任务类型</dt><dd>无畏战列舰</dd></div><div><dt>设定来源</dt><dd>正史设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="tag">企业号 NCC-1701-D 改装型</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-jamestown" aria-labelledby="ship-jamestown-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/jamestown.svg" alt="詹姆斯敦级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-075</span><span>NCC-92500</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">远征母舰 · 扩展设定（非正史）</span>
+      <h2 id="ship-jamestown-title">詹姆斯敦级<span>JAMESTOWN CLASS</span></h2>
+      <p class="ship-dialog__desc">为长期远征与殖民地支援而生的移动母港，舰腹任务舱可整体更换。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NCC-92500</dd></div><div><dt>全长</dt><dd>约 1,450 m</dd></div><div><dt>编制乘员</dt><dd>2,400</dd></div><div><dt>任务类型</dt><dd>远征母舰</dd></div><div><dt>设定来源</dt><dd>扩展设定（非正史）</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-yorktown" aria-labelledby="ship-yorktown-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/yorktown.svg" alt="约克城级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-076</span><span>NCC-1701-F</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">科学巡洋舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-yorktown-title">约克城级<span>YORKTOWN CLASS</span></h2>
+      <p class="ship-dialog__desc">2410 年的联邦旗舰型科学星际巡洋舰，企业号-F 也在同年接受该级改装。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NCC-1701-F</dd></div><div><dt>全长</dt><dd>约 1,100 m</dd></div><div><dt>编制乘员</dt><dd>1,800</dd></div><div><dt>任务类型</dt><dd>科学巡洋舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-kirk" aria-labelledby="ship-kirk-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/kirk.svg" alt="柯克级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-077</span><span>NCC-1701-K</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">时空战列巡洋舰 · 《星际迷航 Online》设定</span>
+      <h2 id="ship-kirk-title">柯克级<span>KIRK CLASS</span></h2>
+      <p class="ship-dialog__desc">宪法级在 32 世纪的精神后继者，可编程物质让引擎舱能够脱离舰体独立机动。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NCC-1701-K</dd></div><div><dt>全长</dt><dd>约 1,200 m</dd></div><div><dt>编制乘员</dt><dd>1,500</dd></div><div><dt>任务类型</dt><dd>时空战列巡洋舰</dd></div><div><dt>设定来源</dt><dd>《星际迷航 Online》设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-universe" aria-labelledby="ship-universe-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/universe.svg" alt="宇宙级星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-078</span><span>NCC-1701-J</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">时空探索舰 · 正史设定</span>
+      <h2 id="ship-universe-title">宇宙级<span>UNIVERSE CLASS</span></h2>
+      <p class="ship-dialog__desc">31 世纪的移动城市，联邦历史上建造过的最庞大星舰之一，任务是探索时间本身。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NCC-1701-J</dd></div><div><dt>全长</dt><dd>约 3,200 m</dd></div><div><dt>编制乘员</dt><dd>6,000</dd></div><div><dt>任务类型</dt><dd>时空探索舰</dd></div><div><dt>设定来源</dt><dd>正史设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="note">已知舰船档案暂未收录。</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+<dialog class="ship-dialog" id="ship-athena" aria-labelledby="ship-athena-title">
+  <button class="ship-dialog__close" type="button" aria-label="关闭档案">✕</button>
+  <div class="ship-dialog__inner">
+    <figure class="ship-dialog__visual">
+      <img src="assets/img/ships/athena.svg" alt="雅典娜号星舰俯视图解" loading="lazy" width="800" height="480">
+      <figcaption><span>TOP VIEW · SC-079</span><span>NCC-82001（暂定）</span></figcaption>
+    </figure>
+    <div class="ship-dialog__body">
+      <span class="kicker">训练舰 · 正史设定</span>
+      <h2 id="ship-athena-title">雅典娜号<span>USS ATHENA CLASS</span></h2>
+      <p class="ship-dialog__desc">《星际迷航：星际舰队学院》中的训练舰，也是学院本身的移动校区。</p>
+      <dl class="data-list"><div><dt>舰级注册</dt><dd>NCC-82001（暂定）</dd></div><div><dt>全长</dt><dd>约 900 m</dd></div><div><dt>编制乘员</dt><dd>1,200 名学员与教官</dd></div><div><dt>任务类型</dt><dd>训练舰</dd></div><div><dt>设定来源</dt><dd>正史设定</dd></div></dl>
+      <div class="divider"></div>
+      <span class="kicker" style="display:block;margin-bottom:12px">已知舰船</span>
+      <div class="badge-row"><span class="tag">雅典娜号 NCC-82001</span></div>
+      <p class="note" style="margin-top:18px">本档案为同人网站整理。除正史舰级外，多数技术参数为估算或未公开；设定来源已在上方标明。</p>
+    </div>
+  </div>
+</dialog>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="星际联邦 · 首页">
+          <span class="brand-mark" aria-hidden="true"><img src="assets/img/federation-mark.png" alt="" width="34" height="34"></span>
+          <span class="brand-text">
+            <strong>星际联邦</strong>
+            <em>UNITED FEDERATION OF PLANETS</em>
+          </span>
+        </a>
+        <p>跨越一千零八十一个宇宙的文明联合体。以和平、探索与相互尊重为基石，星际联邦与一切愿在星光下共存的世界同行。</p>
+        <p class="note" style="margin-top:12px">首都 · 地球 巴黎｜议会 · 旧金山｜星历 10680.1205 · 公元 10680.12.05</p>
+      </div>
+      <div class="footer-col">
+        <h3>联邦机构</h3>
+        <a href="starfleet.html">星际舰队</a>
+        <a href="academy.html">星际舰队学院</a>
+        <a href="temporal.html">时空管理局</a>
+        <a href="federation.html#governance">联邦议会</a>
+        <a href="federation.html#governance">联邦最高法院</a>
+      </div>
+      <div class="footer-col">
+        <h3>档案与文献</h3>
+        <a href="charter.html">星际联邦宪章</a>
+        <a href="ships.html">星舰图鉴</a>
+        <a href="warp.html">曲速推进系统</a>
+        <a href="federation.html#multiverse">一千零八十一个宇宙</a>
+        <a href="federation.html#allies">合作势力</a>
+      </div>
+      <div class="footer-col">
+        <h3>联络</h3>
+        <a href="federation.html#contact">联邦信息总署</a>
+        <a href="academy.html">星际舰队学院招生</a>
+        <a href="temporal.html#report">时间线异常举报</a>
+        <a href="index.html#archive">影像档案</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-word" aria-hidden="true">UNITED FEDERATION OF PLANETS</div>
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 星历 10680 · 星际联邦信息总署 · 本网站为《星际迷航》同人设定项目，非官方站点。</span>
+      <span>STAR TREK 及相关设定版权归 Paramount / CBS 所有 · <a href="charter.html#colophon">档案说明</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="返回顶部">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>
